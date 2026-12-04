@@ -1,44 +1,51 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "period": [
-    "2026-11-02",
-    "2026-11-30"
+    "2026-11-03",
+    "2026-12-01"
   ],
   "rows": [
     {
       "label": "kouver",
-      "clicks": 390,
-      "impressions": 788,
-      "ctr": 49.49,
+      "clicks": 395,
+      "impressions": 802,
+      "ctr": 49.25,
       "position": 1.2
     },
     {
       "label": "kouver reservation",
-      "clicks": 51,
-      "impressions": 78,
-      "ctr": 65.38,
+      "clicks": 52,
+      "impressions": 81,
+      "ctr": 64.2,
       "position": 1
-    },
-    {
-      "label": "koover",
-      "clicks": 15,
-      "impressions": 34,
-      "ctr": 44.12,
-      "position": 1.1
     },
     {
       "label": "brunch nantes",
       "clicks": 14,
-      "impressions": 1183,
+      "impressions": 1189,
       "ctr": 1.18,
       "position": 10.2
     },
     {
+      "label": "koover",
+      "clicks": 14,
+      "impressions": 34,
+      "ctr": 41.18,
+      "position": 1.1
+    },
+    {
       "label": "le bakoua",
       "clicks": 14,
-      "impressions": 146,
-      "ctr": 9.59,
+      "impressions": 156,
+      "ctr": 8.97,
       "position": 7.6
+    },
+    {
+      "label": "logiciel de réservation restaurant",
+      "clicks": 13,
+      "impressions": 496,
+      "ctr": 2.62,
+      "position": 9.4
     },
     {
       "label": "jean charles baron nantes",
@@ -50,107 +57,121 @@
     {
       "label": "hangar 24 nantes",
       "clicks": 11,
-      "impressions": 7620,
+      "impressions": 7756,
       "ctr": 0.14,
-      "position": 7.9
-    },
-    {
-      "label": "logiciel de réservation restaurant",
-      "clicks": 8,
-      "impressions": 491,
-      "ctr": 1.63,
-      "position": 9.2
+      "position": 8.0
     },
     {
       "label": "madame mouette le pouliguen",
-      "clicks": 7,
-      "impressions": 84,
-      "ctr": 8.33,
+      "clicks": 9,
+      "impressions": 89,
+      "ctr": 10.11,
       "position": 2.2
     },
     {
       "label": "evet nantes",
+      "clicks": 6,
+      "impressions": 778,
+      "ctr": 0.77,
+      "position": 4.9
+    },
+    {
+      "label": "pho minh",
+      "clicks": 6,
+      "impressions": 367,
+      "ctr": 1.63,
+      "position": 5.2
+    },
+    {
+      "label": "bistrozza caen",
       "clicks": 5,
-      "impressions": 738,
-      "ctr": 0.68,
-      "position": 4.8
+      "impressions": 124,
+      "ctr": 4.03,
+      "position": 5.6
+    },
+    {
+      "label": "chez maman nantes",
+      "clicks": 5,
+      "impressions": 1733,
+      "ctr": 0.29,
+      "position": 10.0
     },
     {
       "label": "la grange saint reverend",
       "clicks": 5,
-      "impressions": 630,
-      "ctr": 0.79,
+      "impressions": 624,
+      "ctr": 0.8,
       "position": 6.2
-    },
-    {
-      "label": "pho minh",
-      "clicks": 5,
-      "impressions": 359,
-      "ctr": 1.39,
-      "position": 5.2
     },
     {
       "label": "amonē nantes avis",
       "clicks": 4,
-      "impressions": 118,
-      "ctr": 3.39,
+      "impressions": 121,
+      "ctr": 3.31,
       "position": 2.2
     },
     {
       "label": "auberge de l'erdre",
       "clicks": 4,
-      "impressions": 606,
-      "ctr": 0.66,
-      "position": 7.3
+      "impressions": 614,
+      "ctr": 0.65,
+      "position": 7.4
     },
     {
-      "label": "bistrozza caen",
+      "label": "l'idéal nantes",
       "clicks": 4,
-      "impressions": 92,
-      "ctr": 4.35,
-      "position": 5.5
-    },
-    {
-      "label": "chez maman nantes",
-      "clicks": 4,
-      "impressions": 1646,
-      "ctr": 0.24,
-      "position": 10.0
+      "impressions": 625,
+      "ctr": 0.64,
+      "position": 6.2
     },
     {
       "label": "naniwa by edo",
       "clicks": 4,
-      "impressions": 163,
-      "ctr": 2.45,
-      "position": 5.2
+      "impressions": 172,
+      "ctr": 2.33,
+      "position": 5.3
     },
     {
       "label": "restaurant ouvert le 24 décembre au soir nantes",
       "clicks": 4,
-      "impressions": 50,
-      "ctr": 8.0,
-      "position": 6.1
+      "impressions": 52,
+      "ctr": 7.69,
+      "position": 6.2
     },
     {
       "label": "avis sur la grange - restaurant bar / saint révérend",
       "clicks": 3,
-      "impressions": 90,
-      "ctr": 3.33,
-      "position": 2.2
+      "impressions": 79,
+      "ctr": 3.8,
+      "position": 2.1
+    },
+    {
+      "label": "bbq sushi club",
+      "clicks": 3,
+      "impressions": 170,
+      "ctr": 1.76,
+      "position": 7.8
     },
     {
       "label": "bistronomique nantes",
       "clicks": 3,
-      "impressions": 45,
-      "ctr": 6.67,
+      "impressions": 47,
+      "ctr": 6.38,
       "position": 6.4
+    },
+    {
+      "label": "brasserie brest",
+      "clicks": 3,
+      "impressions": 50,
+      "ctr": 6.0,
+      "position": 10.4
     },
     {
       "label": "brunch a nantes",
       "clicks": 3,
-      "impressions": 48,
-      "ctr": 6.25,
-      "position": 11
+      "impressions": 53,
+      "ctr": 5.66,
+      "position": 10.9
     },
     {
       "label": "chez alex carquefou",
@@ -167,31 +188,17 @@
       "position": 4.8
     },
     {
-      "label": "l'idéal nantes",
-      "clicks": 3,
-      "impressions": 625,
-      "ctr": 0.48,
-      "position": 6.2
-    },
-    {
       "label": "la grange - restaurant bar / saint révérend photos",
       "clicks": 3,
-      "impressions": 65,
-      "ctr": 4.62,
+      "impressions": 59,
+      "ctr": 5.08,
       "position": 5.0
-    },
-    {
-      "label": "la grange saint gilles croix de vie",
-      "clicks": 3,
-      "impressions": 325,
-      "ctr": 0.92,
-      "position": 6.1
     },
     {
       "label": "le hangar 24 nantes",
       "clicks": 3,
-      "impressions": 303,
-      "ctr": 0.99,
+      "impressions": 310,
+      "ctr": 0.97,
       "position": 7.9
     },
     {
@@ -204,9 +211,9 @@
     {
       "label": "logiciel de reservation restaurant",
       "clicks": 3,
-      "impressions": 102,
-      "ctr": 2.94,
-      "position": 5.2
+      "impressions": 100,
+      "ctr": 3.0,
+      "position": 5.3
     },
     {
       "label": "logiciel de réservation en ligne restaurant",
@@ -218,43 +225,57 @@
     {
       "label": "logiciel reservation restaurant",
       "clicks": 3,
-      "impressions": 177,
-      "ctr": 1.69,
-      "position": 5.9
+      "impressions": 172,
+      "ctr": 1.74,
+      "position": 6.0
     },
     {
       "label": "logiciel réservation restaurant",
       "clicks": 3,
-      "impressions": 256,
-      "ctr": 1.17,
-      "position": 8.8
+      "impressions": 266,
+      "ctr": 1.13,
+      "position": 9.0
     },
     {
       "label": "magari nantes",
       "clicks": 3,
-      "impressions": 914,
-      "ctr": 0.33,
-      "position": 7.0
+      "impressions": 954,
+      "ctr": 0.31,
+      "position": 6.9
     },
     {
       "label": "meilleurs restaurants rennes",
       "clicks": 3,
-      "impressions": 21,
-      "ctr": 14.29,
-      "position": 8.9
+      "impressions": 26,
+      "ctr": 11.54,
+      "position": 8.8
+    },
+    {
+      "label": "restaurant l uchronie saint sébastien sur loire",
+      "clicks": 3,
+      "impressions": 36,
+      "ctr": 8.33,
+      "position": 9.2
+    },
+    {
+      "label": "restaurant la grange saint-révérend",
+      "clicks": 3,
+      "impressions": 61,
+      "ctr": 4.92,
+      "position": 6.3
     },
     {
       "label": "restaurant route de vannes orvault",
       "clicks": 3,
-      "impressions": 147,
-      "ctr": 2.04,
-      "position": 9.2
+      "impressions": 140,
+      "ctr": 2.14,
+      "position": 9.4
     },
     {
       "label": "sorya nantes",
       "clicks": 3,
-      "impressions": 166,
-      "ctr": 1.81,
+      "impressions": 165,
+      "ctr": 1.82,
       "position": 3.9
     },
     {
@@ -267,8 +288,8 @@
     {
       "label": "almarea",
       "clicks": 2,
-      "impressions": 169,
-      "ctr": 1.18,
+      "impressions": 177,
+      "ctr": 1.13,
       "position": 9.0
     },
     {
@@ -276,7 +297,7 @@
       "clicks": 2,
       "impressions": 116,
       "ctr": 1.72,
-      "position": 18.6
+      "position": 18.5
     },
     {
       "label": "avis sur elise, poisson et braise",
@@ -295,9 +316,9 @@
     {
       "label": "avis sur l'itinéraire",
       "clicks": 2,
-      "impressions": 27,
-      "ctr": 7.41,
-      "position": 3
+      "impressions": 25,
+      "ctr": 8.0,
+      "position": 3.0
     },
     {
       "label": "avis sur la grange restaurant bar saint révérend",
@@ -316,142 +337,142 @@
     {
       "label": "avis sur magari nantes",
       "clicks": 2,
-      "impressions": 84,
-      "ctr": 2.38,
-      "position": 2.6
+      "impressions": 89,
+      "ctr": 2.25,
+      "position": 2.5
     },
     {
       "label": "avis sur restaurant almarea",
       "clicks": 2,
-      "impressions": 42,
-      "ctr": 4.76,
-      "position": 6.0
+      "impressions": 41,
+      "ctr": 4.88,
+      "position": 5.8
     },
     {
       "label": "avis sur restaurant le touareg biarritz",
       "clicks": 2,
-      "impressions": 21,
-      "ctr": 9.52,
+      "impressions": 22,
+      "ctr": 9.09,
       "position": 4.5
     },
     {
       "label": "avis sur villa cosare",
       "clicks": 2,
-      "impressions": 47,
-      "ctr": 4.26,
-      "position": 7.1
-    },
-    {
-      "label": "bbq sushi club",
-      "clicks": 2,
-      "impressions": 141,
-      "ctr": 1.42,
-      "position": 8.0
+      "impressions": 48,
+      "ctr": 4.17,
+      "position": 7.0
     },
     {
       "label": "black shelter orvault rue clément ader orvault",
       "clicks": 2,
-      "impressions": 194,
-      "ctr": 1.03,
+      "impressions": 205,
+      "ctr": 0.98,
       "position": 9.3
     },
     {
-      "label": "brasserie brest",
+      "label": "bocca piena nantes",
       "clicks": 2,
-      "impressions": 30,
-      "ctr": 6.67,
-      "position": 9.5
+      "impressions": 216,
+      "ctr": 0.93,
+      "position": 4.8
     },
     {
       "label": "brunch brunch nantes",
       "clicks": 2,
-      "impressions": 375,
-      "ctr": 0.53,
+      "impressions": 382,
+      "ctr": 0.52,
       "position": 8.7
     },
     {
       "label": "cochon qui fume",
       "clicks": 2,
-      "impressions": 186,
-      "ctr": 1.08,
+      "impressions": 202,
+      "ctr": 0.99,
       "position": 8.8
     },
     {
       "label": "crêperie mamie bigoude nantes photos",
       "clicks": 2,
-      "impressions": 237,
+      "impressions": 238,
       "ctr": 0.84,
       "position": 4.7
     },
     {
       "label": "hangar 24",
       "clicks": 2,
-      "impressions": 3841,
+      "impressions": 3876,
       "ctr": 0.05,
       "position": 8.6
     },
     {
       "label": "kalouna",
       "clicks": 2,
-      "impressions": 184,
-      "ctr": 1.09,
+      "impressions": 185,
+      "ctr": 1.08,
       "position": 7.8
     },
     {
       "label": "kouvert",
       "clicks": 2,
-      "impressions": 30,
-      "ctr": 6.67,
-      "position": 8.3
+      "impressions": 31,
+      "ctr": 6.45,
+      "position": 8.2
     },
     {
       "label": "la 500 nantes",
       "clicks": 2,
-      "impressions": 1959,
+      "impressions": 1983,
       "ctr": 0.1,
       "position": 7.1
     },
     {
       "label": "la cachette nantes",
       "clicks": 2,
-      "impressions": 124,
-      "ctr": 1.61,
+      "impressions": 132,
+      "ctr": 1.52,
       "position": 7.3
     },
     {
       "label": "la grange - restaurant bar / saint révérend avis",
       "clicks": 2,
-      "impressions": 21,
-      "ctr": 9.52,
+      "impressions": 19,
+      "ctr": 10.53,
       "position": 2.1
+    },
+    {
+      "label": "la grange saint gilles croix de vie",
+      "clicks": 2,
+      "impressions": 314,
+      "ctr": 0.64,
+      "position": 6.1
     },
     {
       "label": "la table du pêcheur",
       "clicks": 2,
-      "impressions": 49,
-      "ctr": 4.08,
-      "position": 11.3
+      "impressions": 52,
+      "ctr": 3.85,
+      "position": 11.1
     },
     {
       "label": "le bistrot des halles",
       "clicks": 2,
-      "impressions": 9,
-      "ctr": 22.22,
-      "position": 8.2
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 8.7
     },
     {
       "label": "le chalet saint mars la jaille",
       "clicks": 2,
-      "impressions": 236,
-      "ctr": 0.85,
+      "impressions": 244,
+      "ctr": 0.82,
       "position": 9.3
     },
     {
       "label": "le petit nakama bar bistro 2 pl. françois ii, 44200 nantes",
       "clicks": 2,
-      "impressions": 47,
-      "ctr": 4.26,
-      "position": 5.7
+      "impressions": 44,
+      "ctr": 4.55,
+      "position": 5.6
     },
     {
       "label": "les cabines saint gilles",
@@ -463,44 +484,44 @@
     {
       "label": "louis blanc nantes",
       "clicks": 2,
-      "impressions": 93,
-      "ctr": 2.15,
+      "impressions": 89,
+      "ctr": 2.25,
       "position": 11.1
     },
     {
       "label": "magari bistrot",
       "clicks": 2,
-      "impressions": 160,
-      "ctr": 1.25,
+      "impressions": 162,
+      "ctr": 1.23,
       "position": 5.9
+    },
+    {
+      "label": "meilleurs restaurants nantes",
+      "clicks": 2,
+      "impressions": 44,
+      "ctr": 4.55,
+      "position": 8.9
     },
     {
       "label": "mimosa nantes",
       "clicks": 2,
-      "impressions": 500,
-      "ctr": 0.4,
+      "impressions": 526,
+      "ctr": 0.38,
       "position": 9.9
     },
     {
       "label": "oneul nantes",
       "clicks": 2,
-      "impressions": 157,
-      "ctr": 1.27,
-      "position": 6.1
+      "impressions": 162,
+      "ctr": 1.23,
+      "position": 6.0
     },
     {
       "label": "pho minh nantes",
       "clicks": 2,
-      "impressions": 183,
-      "ctr": 1.09,
+      "impressions": 180,
+      "ctr": 1.11,
       "position": 5.3
-    },
-    {
-      "label": "pilgrim nantes",
-      "clicks": 2,
-      "impressions": 71,
-      "ctr": 2.82,
-      "position": 11.1
     },
     {
       "label": "pilgrim restaurant nantes avis",
@@ -510,25 +531,18 @@
       "position": 7.2
     },
     {
-      "label": "pur jus nantes",
-      "clicks": 2,
-      "impressions": 674,
-      "ctr": 0.3,
-      "position": 7.4
-    },
-    {
       "label": "quartier libre nantes",
       "clicks": 2,
-      "impressions": 284,
-      "ctr": 0.7,
-      "position": 8.7
+      "impressions": 293,
+      "ctr": 0.68,
+      "position": 8.5
     },
     {
       "label": "restaurant amara anglet",
       "clicks": 2,
-      "impressions": 16,
-      "ctr": 12.5,
-      "position": 5.6
+      "impressions": 26,
+      "ctr": 7.69,
+      "position": 5.8
     },
     {
       "label": "restaurant argol 29",
@@ -540,100 +554,100 @@
     {
       "label": "restaurant centre ville le mans",
       "clicks": 2,
-      "impressions": 38,
-      "ctr": 5.26,
-      "position": 5.9
+      "impressions": 53,
+      "ctr": 3.77,
+      "position": 6.2
     },
     {
       "label": "restaurant dalle nantes",
       "clicks": 2,
-      "impressions": 123,
-      "ctr": 1.63,
+      "impressions": 118,
+      "ctr": 1.69,
       "position": 7.3
-    },
-    {
-      "label": "restaurant l uchronie saint sébastien sur loire",
-      "clicks": 2,
-      "impressions": 34,
-      "ctr": 5.88,
-      "position": 9.3
     },
     {
       "label": "restaurant la grange saint reverend",
       "clicks": 2,
-      "impressions": 431,
-      "ctr": 0.46,
-      "position": 6.0
-    },
-    {
-      "label": "restaurant la grange saint-révérend",
-      "clicks": 2,
-      "impressions": 61,
-      "ctr": 3.28,
-      "position": 6.4
+      "impressions": 425,
+      "ctr": 0.47,
+      "position": 6.1
     },
     {
       "label": "restaurant le bourgeois",
       "clicks": 2,
-      "impressions": 216,
-      "ctr": 0.93,
+      "impressions": 226,
+      "ctr": 0.88,
       "position": 7.2
+    },
+    {
+      "label": "restaurant le mans centre ville",
+      "clicks": 2,
+      "impressions": 215,
+      "ctr": 0.93,
+      "position": 7.0
     },
     {
       "label": "restaurant libanais nantes",
       "clicks": 2,
-      "impressions": 123,
-      "ctr": 1.63,
-      "position": 12.7
+      "impressions": 131,
+      "ctr": 1.53,
+      "position": 12.6
     },
     {
       "label": "restaurant lorient centre ville",
       "clicks": 2,
-      "impressions": 102,
-      "ctr": 1.96,
-      "position": 7.0
+      "impressions": 124,
+      "ctr": 1.61,
+      "position": 7.2
     },
     {
       "label": "restaurant magari nantes",
       "clicks": 2,
-      "impressions": 30,
-      "ctr": 6.67,
-      "position": 5.1
+      "impressions": 31,
+      "ctr": 6.45,
+      "position": 5.2
     },
     {
       "label": "restaurant rezé",
       "clicks": 2,
-      "impressions": 62,
-      "ctr": 3.23,
-      "position": 9.1
+      "impressions": 65,
+      "ctr": 3.08,
+      "position": 8.9
+    },
+    {
+      "label": "restaurant saumur",
+      "clicks": 2,
+      "impressions": 122,
+      "ctr": 1.64,
+      "position": 11.9
     },
     {
       "label": "tire fesse bouguenais",
       "clicks": 2,
-      "impressions": 662,
-      "ctr": 0.3,
-      "position": 7.8
+      "impressions": 711,
+      "ctr": 0.28,
+      "position": 7.7
     },
     {
       "label": "un pavé dans la vigne",
       "clicks": 2,
-      "impressions": 202,
-      "ctr": 0.99,
-      "position": 9.3
+      "impressions": 206,
+      "ctr": 0.97,
+      "position": 9.2
     },
     {
       "label": "14 avenue la baule",
       "clicks": 1,
-      "impressions": 182,
-      "ctr": 0.55,
-      "position": 5.7
+      "impressions": 169,
+      "ctr": 0.59,
+      "position": 5.9
     },
     {
       "label": "150 rue du moulin de la rousselière 44800 saint-herblain",
       "clicks": 1,
-      "impressions": 26,
-      "ctr": 3.85,
-      "position": 6.8
+      "impressions": 29,
+      "ctr": 3.45,
+      "position": 6.6
     },
     {
       "label": "180 g nantes",
@@ -652,15 +666,15 @@
     {
       "label": "2 potes au feu avis",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 6.25,
-      "position": 8.8
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 8.4
     },
     {
       "label": "27 quai président wilson nantes",
       "clicks": 1,
-      "impressions": 137,
-      "ctr": 0.73,
+      "impressions": 136,
+      "ctr": 0.74,
       "position": 5.4
     },
     {
@@ -673,44 +687,58 @@
     {
       "label": "4.44 bar lounge",
       "clicks": 1,
-      "impressions": 91,
-      "ctr": 1.1,
+      "impressions": 89,
+      "ctr": 1.12,
       "position": 5.5
     },
     {
       "label": "a la boca nantes",
       "clicks": 1,
-      "impressions": 81,
-      "ctr": 1.23,
+      "impressions": 79,
+      "ctr": 1.27,
       "position": 6.9
     },
     {
       "label": "ailleurs pornic",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 6.25,
-      "position": 8.4
+      "impressions": 20,
+      "ctr": 5.0,
+      "position": 8.6
     },
     {
       "label": "ak shelter saint herblain",
       "clicks": 1,
-      "impressions": 325,
-      "ctr": 0.31,
-      "position": 5.5
+      "impressions": 339,
+      "ctr": 0.29,
+      "position": 5.4
     },
     {
       "label": "ak shelter saint-herblain",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 3.12,
+      "impressions": 34,
+      "ctr": 2.94,
       "position": 5.8
     },
     {
       "label": "amara anglet",
       "clicks": 1,
-      "impressions": 64,
-      "ctr": 1.56,
-      "position": 5.3
+      "impressions": 86,
+      "ctr": 1.16,
+      "position": 5.4
+    },
+    {
+      "label": "amara anglet menu",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 6.1
+    },
+    {
+      "label": "amara restaurant de poisson 7 pl. des docteurs gentilhe, 64600 anglet",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 2.2
     },
     {
       "label": "amone",
@@ -722,9 +750,9 @@
     {
       "label": "atelier du bobun",
       "clicks": 1,
-      "impressions": 88,
-      "ctr": 1.14,
-      "position": 5.0
+      "impressions": 79,
+      "ctr": 1.27,
+      "position": 5
     },
     {
       "label": "au p'tit charly",
@@ -736,16 +764,16 @@
     {
       "label": "au p'tit plaisir noirmoutier",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 14.29,
-      "position": 5.1
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 4.8
     },
     {
       "label": "au p'tit plaisir restaurant 7 rue des trappes, 85740 l'épine",
       "clicks": 1,
       "impressions": 15,
       "ctr": 6.67,
-      "position": 6.9
+      "position": 6.7
     },
     {
       "label": "au pied de l'escalier clisson",
@@ -757,8 +785,8 @@
     {
       "label": "auberge de l'erdre la chapelle-sur-erdre",
       "clicks": 1,
-      "impressions": 18,
-      "ctr": 5.56,
+      "impressions": 17,
+      "ctr": 5.88,
       "position": 6
     },
     {
@@ -790,11 +818,25 @@
       "position": 7.8
     },
     {
+      "label": "avis sur amara anglet",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 1.9
+    },
+    {
       "label": "avis sur au p'tit charly",
       "clicks": 1,
-      "impressions": 17,
-      "ctr": 5.88,
+      "impressions": 18,
+      "ctr": 5.56,
       "position": 2.3
+    },
+    {
+      "label": "avis sur black shelter orvault",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 5.6
     },
     {
       "label": "avis sur bloom la baule",
@@ -806,51 +848,58 @@
     {
       "label": "avis sur bouillon de poule clisson",
       "clicks": 1,
-      "impressions": 45,
-      "ctr": 2.22,
-      "position": 6.0
+      "impressions": 50,
+      "ctr": 2.0,
+      "position": 6.2
     },
     {
       "label": "avis sur bouillon paradis",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 3.5
+      "impressions": 3,
+      "ctr": 33.33,
+      "position": 3.3
     },
     {
       "label": "avis sur brunch the garden - nantes",
       "clicks": 1,
-      "impressions": 112,
-      "ctr": 0.89,
+      "impressions": 115,
+      "ctr": 0.87,
       "position": 3.0
     },
     {
       "label": "avis sur cafe okami",
       "clicks": 1,
-      "impressions": 37,
-      "ctr": 2.7,
-      "position": 9.4
+      "impressions": 39,
+      "ctr": 2.56,
+      "position": 9.3
     },
     {
       "label": "avis sur chez maman nantes",
       "clicks": 1,
-      "impressions": 62,
-      "ctr": 1.61,
-      "position": 4.9
+      "impressions": 64,
+      "ctr": 1.56,
+      "position": 4.8
     },
     {
       "label": "avis sur crêperie mamie bigoude nantes",
       "clicks": 1,
-      "impressions": 122,
-      "ctr": 0.82,
+      "impressions": 121,
+      "ctr": 0.83,
       "position": 2.1
     },
     {
       "label": "avis sur dalle - resto comptoir nantes",
       "clicks": 1,
-      "impressions": 20,
-      "ctr": 5.0,
+      "impressions": 19,
+      "ctr": 5.26,
       "position": 3.4
+    },
+    {
+      "label": "avis sur dazuma",
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": 2.22,
+      "position": 4.1
     },
     {
       "label": "avis sur dbk.nantes",
@@ -862,15 +911,15 @@
     {
       "label": "avis sur freia-restaurant",
       "clicks": 1,
-      "impressions": 65,
-      "ctr": 1.54,
+      "impressions": 71,
+      "ctr": 1.41,
       "position": 5.8
     },
     {
       "label": "avis sur giorgio-restaurant-nantes",
       "clicks": 1,
-      "impressions": 88,
-      "ctr": 1.14,
+      "impressions": 87,
+      "ctr": 1.15,
       "position": 5.5
     },
     {
@@ -883,9 +932,9 @@
     {
       "label": "avis sur la cuillère en bois saint-malo",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 3.4
+      "impressions": 26,
+      "ctr": 3.85,
+      "position": 3.3
     },
     {
       "label": "avis sur la flambée saint-brevin-les-pins",
@@ -897,8 +946,8 @@
     {
       "label": "avis sur la kaz – grillades au feu de bois pornic",
       "clicks": 1,
-      "impressions": 53,
-      "ctr": 1.89,
+      "impressions": 52,
+      "ctr": 1.92,
       "position": 3.8
     },
     {
@@ -911,16 +960,16 @@
     {
       "label": "avis sur la tantina de burgos",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 12.5,
-      "position": 6.5
+      "impressions": 12,
+      "ctr": 8.33,
+      "position": 5.8
     },
     {
       "label": "avis sur la trattoria - pizzeria des arceaux",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 4.5
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 4.6
     },
     {
       "label": "avis sur lagrange bayonne",
@@ -939,9 +988,9 @@
     {
       "label": "avis sur le patio'nnément",
       "clicks": 1,
-      "impressions": 69,
-      "ctr": 1.45,
-      "position": 4.8
+      "impressions": 74,
+      "ctr": 1.35,
+      "position": 5.0
     },
     {
       "label": "avis sur le roy d’ys",
@@ -953,30 +1002,37 @@
     {
       "label": "avis sur les cadets",
       "clicks": 1,
-      "impressions": 57,
-      "ctr": 1.75,
-      "position": 6.7
+      "impressions": 68,
+      "ctr": 1.47,
+      "position": 6.6
     },
     {
       "label": "avis sur les fils à maman saint-herblain nantes atlantis",
       "clicks": 1,
-      "impressions": 56,
-      "ctr": 1.79,
-      "position": 5.1
+      "impressions": 63,
+      "ctr": 1.59,
+      "position": 5.2
     },
     {
       "label": "avis sur les lapins de la butte",
       "clicks": 1,
-      "impressions": 54,
-      "ctr": 1.85,
-      "position": 4.9
+      "impressions": 55,
+      "ctr": 1.82,
+      "position": 4.8
     },
     {
       "label": "avis sur moïa restaurant",
       "clicks": 1,
-      "impressions": 127,
-      "ctr": 0.79,
+      "impressions": 129,
+      "ctr": 0.78,
       "position": 6.1
+    },
+    {
+      "label": "avis sur piccia",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 3
     },
     {
       "label": "avis sur restaurant l'oliveraie saint-sébastien-sur-loire",
@@ -988,30 +1044,30 @@
     {
       "label": "avis sur restaurant la civelle",
       "clicks": 1,
-      "impressions": 86,
-      "ctr": 1.16,
-      "position": 6.9
+      "impressions": 91,
+      "ctr": 1.1,
+      "position": 6.8
     },
     {
       "label": "avis sur restaurant lacertus",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 14.29,
-      "position": 5.6
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 5.4
     },
     {
       "label": "avis sur tel père tel fils vertou",
       "clicks": 1,
-      "impressions": 29,
-      "ctr": 3.45,
-      "position": 4.5
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 4.4
     },
     {
-      "label": "avis sur topette-bistrot",
+      "label": "avis sur ty cosy",
       "clicks": 1,
-      "impressions": 39,
-      "ctr": 2.56,
-      "position": 5.0
+      "impressions": 3,
+      "ctr": 33.33,
+      "position": 4
     },
     {
       "label": "avis sur valentina rezé",
@@ -1030,16 +1086,16 @@
     {
       "label": "bagel nantes",
       "clicks": 1,
-      "impressions": 64,
-      "ctr": 1.56,
+      "impressions": 66,
+      "ctr": 1.52,
       "position": 9.8
     },
     {
       "label": "banh mi nantes",
       "clicks": 1,
-      "impressions": 101,
-      "ctr": 0.99,
-      "position": 5.1
+      "impressions": 108,
+      "ctr": 0.93,
+      "position": 5.3
     },
     {
       "label": "banh mie nantes",
@@ -1051,21 +1107,21 @@
     {
       "label": "bar lounge nantes",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 6.25,
-      "position": 16.1
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 15.9
     },
     {
       "label": "bar savenay",
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 6.67,
+      "impressions": 18,
+      "ctr": 5.56,
       "position": 8.9
     },
     {
       "label": "basta nantes",
       "clicks": 1,
-      "impressions": 221,
+      "impressions": 220,
       "ctr": 0.45,
       "position": 7.2
     },
@@ -1093,9 +1149,9 @@
     {
       "label": "berlin 1989 ile de nantes",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 7.7
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 6.9
     },
     {
       "label": "beunch nantes",
@@ -1128,9 +1184,9 @@
     {
       "label": "bistrot poppie",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 3.12,
-      "position": 6.1
+      "impressions": 36,
+      "ctr": 2.78,
+      "position": 5.9
     },
     {
       "label": "bistrot saigon photos",
@@ -1142,9 +1198,9 @@
     {
       "label": "bistrozza",
       "clicks": 1,
-      "impressions": 232,
-      "ctr": 0.43,
-      "position": 8.6
+      "impressions": 279,
+      "ctr": 0.36,
+      "position": 8.5
     },
     {
       "label": "blue bar royan",
@@ -1154,32 +1210,18 @@
       "position": 8.3
     },
     {
-      "label": "bobun nantes",
-      "clicks": 1,
-      "impressions": 79,
-      "ctr": 1.27,
-      "position": 10.0
-    },
-    {
       "label": "bocca nantes",
       "clicks": 1,
-      "impressions": 409,
+      "impressions": 416,
       "ctr": 0.24,
-      "position": 7.2
+      "position": 7.1
     },
     {
       "label": "bocca piena",
       "clicks": 1,
-      "impressions": 59,
-      "ctr": 1.69,
-      "position": 4.8
-    },
-    {
-      "label": "bocca piena nantes",
-      "clicks": 1,
-      "impressions": 213,
-      "ctr": 0.47,
-      "position": 4.8
+      "impressions": 64,
+      "ctr": 1.56,
+      "position": 4.9
     },
     {
       "label": "bon restaurant brest",
@@ -1205,37 +1247,44 @@
     {
       "label": "brasserie paillette basse goulaine",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 8.33,
+      "impressions": 13,
+      "ctr": 7.69,
       "position": 8.2
+    },
+    {
+      "label": "brasserie paillette pole sud",
+      "clicks": 1,
+      "impressions": 62,
+      "ctr": 1.61,
+      "position": 6.5
     },
     {
       "label": "brasserie rennes",
       "clicks": 1,
-      "impressions": 102,
-      "ctr": 0.98,
-      "position": 8.9
+      "impressions": 113,
+      "ctr": 0.88,
+      "position": 8.8
     },
     {
       "label": "brasserie rouen",
       "clicks": 1,
-      "impressions": 112,
-      "ctr": 0.89,
-      "position": 7.8
+      "impressions": 136,
+      "ctr": 0.74,
+      "position": 8.0
     },
     {
       "label": "brasserie rouen centre ville",
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 3.57,
+      "impressions": 30,
+      "ctr": 3.33,
       "position": 6.9
     },
     {
       "label": "brasserie saint brieuc",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 7.4
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 7.2
     },
     {
       "label": "brasseries rennes",
@@ -1268,9 +1317,9 @@
     {
       "label": "brunch vegan nantes",
       "clicks": 1,
-      "impressions": 37,
-      "ctr": 2.7,
-      "position": 8.2
+      "impressions": 35,
+      "ctr": 2.86,
+      "position": 8.4
     },
     {
       "label": "burger bouaye",
@@ -1282,16 +1331,16 @@
     {
       "label": "café des jacobins rennes",
       "clicks": 1,
-      "impressions": 93,
-      "ctr": 1.08,
-      "position": 11.6
+      "impressions": 104,
+      "ctr": 0.96,
+      "position": 11.7
     },
     {
       "label": "cascade clisson",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 4.55,
-      "position": 10.7
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 11
     },
     {
       "label": "causette",
@@ -1308,6 +1357,13 @@
       "position": 5.2
     },
     {
+      "label": "chez hubert avis",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 3.3
+    },
+    {
       "label": "chez karine restaurant",
       "clicks": 1,
       "impressions": 3,
@@ -1317,51 +1373,51 @@
     {
       "label": "chez mamie nenette",
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 4.17,
-      "position": 7.6
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 7.4
     },
     {
       "label": "chez marcel la baule",
       "clicks": 1,
-      "impressions": 85,
-      "ctr": 1.18,
-      "position": 7
+      "impressions": 89,
+      "ctr": 1.12,
+      "position": 7.0
     },
     {
       "label": "chez pipette avis",
       "clicks": 1,
-      "impressions": 58,
-      "ctr": 1.72,
-      "position": 7.7
+      "impressions": 61,
+      "ctr": 1.64,
+      "position": 7.5
     },
     {
       "label": "chez wo",
       "clicks": 1,
-      "impressions": 52,
-      "ctr": 1.92,
-      "position": 8.2
+      "impressions": 54,
+      "ctr": 1.85,
+      "position": 8.0
     },
     {
       "label": "circus sainte luce",
       "clicks": 1,
-      "impressions": 75,
-      "ctr": 1.33,
-      "position": 7.5
+      "impressions": 82,
+      "ctr": 1.22,
+      "position": 7.4
     },
     {
       "label": "cly coffee house",
       "clicks": 1,
-      "impressions": 620,
+      "impressions": 614,
       "ctr": 0.16,
-      "position": 6.8
+      "position": 6.7
     },
     {
       "label": "cly coffee house nantes",
       "clicks": 1,
-      "impressions": 67,
-      "ctr": 1.49,
-      "position": 6.2
+      "impressions": 63,
+      "ctr": 1.59,
+      "position": 6.1
     },
     {
       "label": "coffee shop ile de nantes",
@@ -1380,15 +1436,15 @@
     {
       "label": "cote baie la bernerie en retz",
       "clicks": 1,
-      "impressions": 74,
-      "ctr": 1.35,
+      "impressions": 77,
+      "ctr": 1.3,
       "position": 7.8
     },
     {
       "label": "cote et baie",
       "clicks": 1,
-      "impressions": 167,
-      "ctr": 0.6,
+      "impressions": 172,
+      "ctr": 0.58,
       "position": 8.3
     },
     {
@@ -1403,13 +1459,13 @@
       "clicks": 1,
       "impressions": 26,
       "ctr": 3.85,
-      "position": 9.0
+      "position": 9.1
     },
     {
       "label": "creperie dinan",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
+      "impressions": 5,
+      "ctr": 20.0,
       "position": 1.2
     },
     {
@@ -1422,22 +1478,29 @@
     {
       "label": "creperie mamie bigoude nantes",
       "clicks": 1,
-      "impressions": 92,
-      "ctr": 1.09,
+      "impressions": 89,
+      "ctr": 1.12,
       "position": 9.5
+    },
+    {
+      "label": "creperie nantes",
+      "clicks": 1,
+      "impressions": 73,
+      "ctr": 1.37,
+      "position": 11.8
     },
     {
       "label": "creperie roscoff",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
-      "position": 7.6
+      "impressions": 18,
+      "ctr": 5.56,
+      "position": 6.8
     },
     {
       "label": "creperie saint jean de monts",
       "clicks": 1,
-      "impressions": 62,
-      "ctr": 1.61,
+      "impressions": 58,
+      "ctr": 1.72,
       "position": 7.7
     },
     {
@@ -1450,15 +1513,15 @@
     {
       "label": "crêperie de l'horloge crêperie 9 rue de l'horloge, 22100 dinan",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 4.4
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 4.7
     },
     {
       "label": "crêperie mamie bigoude nantes avis",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 4.76,
+      "impressions": 22,
+      "ctr": 4.55,
       "position": 2.2
     },
     {
@@ -1478,22 +1541,22 @@
     {
       "label": "db burger",
       "clicks": 1,
-      "impressions": 266,
-      "ctr": 0.38,
-      "position": 7.8
+      "impressions": 274,
+      "ctr": 0.36,
+      "position": 7.7
     },
     {
       "label": "db burger - nantes photos",
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 4.17,
-      "position": 5.0
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 4.6
     },
     {
       "label": "db burger nantes",
       "clicks": 1,
-      "impressions": 319,
-      "ctr": 0.31,
+      "impressions": 312,
+      "ctr": 0.32,
       "position": 7.0
     },
     {
@@ -1506,15 +1569,15 @@
     {
       "label": "dockside nantes",
       "clicks": 1,
-      "impressions": 591,
-      "ctr": 0.17,
+      "impressions": 614,
+      "ctr": 0.16,
       "position": 9.3
     },
     {
       "label": "domoro nantes",
       "clicks": 1,
-      "impressions": 150,
-      "ctr": 0.67,
+      "impressions": 153,
+      "ctr": 0.65,
       "position": 10.2
     },
     {
@@ -1534,8 +1597,8 @@
     {
       "label": "du coq a l'ane nantes",
       "clicks": 1,
-      "impressions": 47,
-      "ctr": 2.13,
+      "impressions": 41,
+      "ctr": 2.44,
       "position": 9.5
     },
     {
@@ -1555,30 +1618,30 @@
     {
       "label": "empanadas nantes",
       "clicks": 1,
-      "impressions": 204,
+      "impressions": 203,
       "ctr": 0.49,
       "position": 10.9
     },
     {
       "label": "en champs the nantes",
       "clicks": 1,
-      "impressions": 132,
-      "ctr": 0.76,
-      "position": 7.8
+      "impressions": 130,
+      "ctr": 0.77,
+      "position": 7.7
     },
     {
       "label": "evet",
       "clicks": 1,
-      "impressions": 526,
-      "ctr": 0.19,
+      "impressions": 549,
+      "ctr": 0.18,
       "position": 6.5
     },
     {
       "label": "evet kebab nantes",
       "clicks": 1,
-      "impressions": 31,
-      "ctr": 3.23,
-      "position": 3.9
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 4.0
     },
     {
       "label": "evet photos",
@@ -1590,16 +1653,16 @@
     {
       "label": "evet restaurant nantes",
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 6.67,
+      "impressions": 16,
+      "ctr": 6.25,
       "position": 5.5
     },
     {
       "label": "fair-e nantes",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 10.1
+      "impressions": 29,
+      "ctr": 3.45,
+      "position": 9.7
     },
     {
       "label": "fast food pas cher nantes",
@@ -1611,16 +1674,16 @@
     {
       "label": "ferme lizarraga avis",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 11.11,
-      "position": 4.8
+      "impressions": 12,
+      "ctr": 8.33,
+      "position": 4.4
     },
     {
       "label": "ferveur",
       "clicks": 1,
-      "impressions": 43,
-      "ctr": 2.33,
-      "position": 13.4
+      "impressions": 46,
+      "ctr": 2.17,
+      "position": 13.2
     },
     {
       "label": "ferveur restaurant menu",
@@ -1632,8 +1695,8 @@
     {
       "label": "foodcollect",
       "clicks": 1,
-      "impressions": 128,
-      "ctr": 0.78,
+      "impressions": 127,
+      "ctr": 0.79,
       "position": 8.4
     },
     {
@@ -1646,9 +1709,9 @@
     {
       "label": "goia",
       "clicks": 1,
-      "impressions": 33,
-      "ctr": 3.03,
-      "position": 10.4
+      "impressions": 37,
+      "ctr": 2.7,
+      "position": 10.0
     },
     {
       "label": "grain de poivre et fleur de sel",
@@ -1662,26 +1725,26 @@
       "clicks": 1,
       "impressions": 202,
       "ctr": 0.5,
-      "position": 8.5
+      "position": 8.4
     },
     {
       "label": "guillaume touchard",
       "clicks": 1,
-      "impressions": 39,
-      "ctr": 2.56,
-      "position": 4.5
+      "impressions": 38,
+      "ctr": 2.63,
+      "position": 4.6
     },
     {
       "label": "guinguette chateau thebaud",
       "clicks": 1,
-      "impressions": 115,
-      "ctr": 0.87,
+      "impressions": 114,
+      "ctr": 0.88,
       "position": 8.6
     },
     {
       "label": "hangar 24 ile de nantes",
       "clicks": 1,
-      "impressions": 203,
+      "impressions": 204,
       "ctr": 0.49,
       "position": 7.3
     },
@@ -1723,9 +1786,9 @@
     {
       "label": "jack's corner",
       "clicks": 1,
-      "impressions": 63,
-      "ctr": 1.59,
-      "position": 6.0
+      "impressions": 71,
+      "ctr": 1.41,
+      "position": 6.3
     },
     {
       "label": "jardin gourmand photos",
@@ -1742,10 +1805,17 @@
       "position": 2
     },
     {
+      "label": "jean de la queue nantes",
+      "clicks": 1,
+      "impressions": 116,
+      "ctr": 0.86,
+      "position": 6.9
+    },
+    {
       "label": "josephine b nantes",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
+      "impressions": 26,
+      "ctr": 3.85,
       "position": 10.8
     },
     {
@@ -1758,8 +1828,8 @@
     {
       "label": "kebab evet nantes",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 6.25,
+      "impressions": 17,
+      "ctr": 5.88,
       "position": 4.6
     },
     {
@@ -1772,23 +1842,23 @@
     {
       "label": "l'atelier saint georges de didonne",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 8.33,
-      "position": 4.5
+      "impressions": 14,
+      "ctr": 7.14,
+      "position": 4.7
     },
     {
       "label": "l'auberge de l'erdre",
       "clicks": 1,
-      "impressions": 184,
+      "impressions": 186,
       "ctr": 0.54,
       "position": 5.2
     },
     {
       "label": "l'authentique barbatre",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 6.7
+      "impressions": 25,
+      "ctr": 4.0,
+      "position": 6.8
     },
     {
       "label": "l'avenue saint nazaire",
@@ -1807,30 +1877,30 @@
     {
       "label": "l'itinéraire",
       "clicks": 1,
-      "impressions": 202,
-      "ctr": 0.5,
+      "impressions": 215,
+      "ctr": 0.47,
       "position": 8.5
     },
     {
       "label": "l'uchronie saint sébastien",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 6.25,
+      "impressions": 14,
+      "ctr": 7.14,
       "position": 8.9
     },
     {
       "label": "l'échappée morlaix",
       "clicks": 1,
-      "impressions": 218,
-      "ctr": 0.46,
+      "impressions": 283,
+      "ctr": 0.35,
       "position": 8.7
     },
     {
       "label": "la bodega nantes",
       "clicks": 1,
-      "impressions": 301,
-      "ctr": 0.33,
-      "position": 8.3
+      "impressions": 309,
+      "ctr": 0.32,
+      "position": 8.2
     },
     {
       "label": "la cabane du bouffay",
@@ -1842,8 +1912,8 @@
     {
       "label": "la cabane nantes",
       "clicks": 1,
-      "impressions": 258,
-      "ctr": 0.39,
+      "impressions": 269,
+      "ctr": 0.37,
       "position": 8.1
     },
     {
@@ -1856,30 +1926,30 @@
     {
       "label": "la chaumiere cesson sevigne",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 12.5,
-      "position": 6.1
+      "impressions": 9,
+      "ctr": 11.11,
+      "position": 5.8
     },
     {
       "label": "la chope gourmande",
       "clicks": 1,
-      "impressions": 86,
-      "ctr": 1.16,
-      "position": 8.6
+      "impressions": 89,
+      "ctr": 1.12,
+      "position": 8.4
     },
     {
       "label": "la cotriade ploumanach",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 8.1
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 8.2
     },
     {
       "label": "la crêperie du quai",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 7
+      "impressions": 3,
+      "ctr": 33.33,
+      "position": 6.7
     },
     {
       "label": "la cuillère en bois photos",
@@ -1891,16 +1961,16 @@
     {
       "label": "la cuisine de madeleine le mans",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 4.76,
-      "position": 5.3
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 5.5
     },
     {
       "label": "la gigouillette",
       "clicks": 1,
       "impressions": 78,
       "ctr": 1.28,
-      "position": 6.6
+      "position": 6.5
     },
     {
       "label": "la godille la turballe",
@@ -1912,30 +1982,30 @@
     {
       "label": "la grange",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 9.09,
-      "position": 2.8
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 3
     },
     {
       "label": "la grange - restaurant bar / saint révérend",
       "clicks": 1,
-      "impressions": 76,
-      "ctr": 1.32,
+      "impressions": 67,
+      "ctr": 1.49,
       "position": 5.7
     },
     {
       "label": "la grange st reverend",
       "clicks": 1,
-      "impressions": 221,
-      "ctr": 0.45,
+      "impressions": 216,
+      "ctr": 0.46,
       "position": 6.2
     },
     {
       "label": "la grignotière",
       "clicks": 1,
-      "impressions": 108,
-      "ctr": 0.93,
-      "position": 8.3
+      "impressions": 113,
+      "ctr": 0.88,
+      "position": 8.2
     },
     {
       "label": "la grignotière bouaye",
@@ -1947,23 +2017,30 @@
     {
       "label": "la gua",
       "clicks": 1,
-      "impressions": 63,
-      "ctr": 1.59,
-      "position": 8.4
+      "impressions": 73,
+      "ctr": 1.37,
+      "position": 8.5
     },
     {
       "label": "la kaz – grillades au feu de bois avis",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 3.12,
-      "position": 4.4
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 4.3
     },
     {
       "label": "la loco nantes",
       "clicks": 1,
-      "impressions": 120,
-      "ctr": 0.83,
-      "position": 10.8
+      "impressions": 156,
+      "ctr": 0.64,
+      "position": 10.5
+    },
+    {
+      "label": "la mer a boire quiberon",
+      "clicks": 1,
+      "impressions": 79,
+      "ctr": 1.27,
+      "position": 5.9
     },
     {
       "label": "la mongouste",
@@ -1975,9 +2052,9 @@
     {
       "label": "la moulerie de la gare",
       "clicks": 1,
-      "impressions": 74,
-      "ctr": 1.35,
-      "position": 8.5
+      "impressions": 71,
+      "ctr": 1.41,
+      "position": 8.4
     },
     {
       "label": "la moulerie notre dame de monts",
@@ -1996,71 +2073,78 @@
     {
       "label": "la parenthèse les sorinières horaires",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 3.7,
-      "position": 7.3
+      "impressions": 29,
+      "ctr": 3.45,
+      "position": 7.4
     },
     {
-      "label": "la pente douce nantes",
+      "label": "la petite folie st pol",
       "clicks": 1,
-      "impressions": 354,
-      "ctr": 0.28,
-      "position": 6.7
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 8.0
     },
     {
       "label": "la petite place les moutiers",
       "clicks": 1,
-      "impressions": 91,
-      "ctr": 1.1,
-      "position": 8.5
+      "impressions": 93,
+      "ctr": 1.08,
+      "position": 8.6
     },
     {
       "label": "la poterne caen",
       "clicks": 1,
-      "impressions": 72,
-      "ctr": 1.39,
+      "impressions": 83,
+      "ctr": 1.2,
       "position": 10.9
     },
     {
       "label": "la ritournelle coueron",
       "clicks": 1,
-      "impressions": 36,
-      "ctr": 2.78,
-      "position": 9.3
+      "impressions": 35,
+      "ctr": 2.86,
+      "position": 9
     },
     {
       "label": "la santonine breuillet",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 4.76,
+      "impressions": 23,
+      "ctr": 4.35,
       "position": 7.6
     },
     {
       "label": "la table de joseph avis",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 6.2
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 6
+    },
+    {
+      "label": "la table de joseph elven",
+      "clicks": 1,
+      "impressions": 110,
+      "ctr": 0.91,
+      "position": 7.4
     },
     {
       "label": "la table du coin nantes",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 6.7
+      "impressions": 29,
+      "ctr": 3.45,
+      "position": 6.6
     },
     {
       "label": "la table du coin saint herblain",
       "clicks": 1,
-      "impressions": 169,
-      "ctr": 0.59,
-      "position": 6.7
+      "impressions": 178,
+      "ctr": 0.56,
+      "position": 6.6
     },
     {
       "label": "la vacherie nantes",
       "clicks": 1,
-      "impressions": 243,
-      "ctr": 0.41,
+      "impressions": 262,
+      "ctr": 0.38,
       "position": 8.0
     },
     {
@@ -2080,16 +2164,16 @@
     {
       "label": "le 14 avenue la baule",
       "clicks": 1,
-      "impressions": 58,
-      "ctr": 1.72,
-      "position": 7.8
+      "impressions": 61,
+      "ctr": 1.64,
+      "position": 7.9
     },
     {
       "label": "le 14 la baule",
       "clicks": 1,
-      "impressions": 51,
-      "ctr": 1.96,
-      "position": 10
+      "impressions": 48,
+      "ctr": 2.08,
+      "position": 10.1
     },
     {
       "label": "le bakoua photos",
@@ -2099,11 +2183,18 @@
       "position": 5.8
     },
     {
+      "label": "le beau nid",
+      "clicks": 1,
+      "impressions": 267,
+      "ctr": 0.37,
+      "position": 7.6
+    },
+    {
       "label": "le beau nid menu",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 9.6
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 9.5
     },
     {
       "label": "le berlin 1989 nantes",
@@ -2115,16 +2206,30 @@
     {
       "label": "le bistro de jean",
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 6.67,
-      "position": 9.4
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 9.5
     },
     {
       "label": "le bistrot de la marine rochefort",
       "clicks": 1,
-      "impressions": 84,
-      "ctr": 1.19,
-      "position": 10.4
+      "impressions": 91,
+      "ctr": 1.1,
+      "position": 10.5
+    },
+    {
+      "label": "le bouche à oreille nantes",
+      "clicks": 1,
+      "impressions": 257,
+      "ctr": 0.39,
+      "position": 8.0
+    },
+    {
+      "label": "le bouillon avis",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 5
     },
     {
       "label": "le bouillon saint-saturnin",
@@ -2152,35 +2257,42 @@
       "clicks": 1,
       "impressions": 31,
       "ctr": 3.23,
-      "position": 7.9
+      "position": 8.0
     },
     {
       "label": "le brocéliande nantes",
       "clicks": 1,
-      "impressions": 334,
-      "ctr": 0.3,
+      "impressions": 325,
+      "ctr": 0.31,
       "position": 8.0
     },
     {
       "label": "le brocéliande photos",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 7.6
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 6.8
     },
     {
       "label": "le cafe de la plage pouliguen",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 6.2
+      "impressions": 25,
+      "ctr": 4.0,
+      "position": 6.4
+    },
+    {
+      "label": "le cafe des jacobins",
+      "clicks": 1,
+      "impressions": 38,
+      "ctr": 2.63,
+      "position": 10.2
     },
     {
       "label": "le ciel de rennes",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 3.7,
-      "position": 8.7
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 8.8
     },
     {
       "label": "le circus nantes avis",
@@ -2192,58 +2304,72 @@
     {
       "label": "le cochon qui fume avis",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.14,
-      "position": 5.2
+      "impressions": 15,
+      "ctr": 6.67,
+      "position": 5.3
     },
     {
       "label": "le comptoir de mamie bigoude",
       "clicks": 1,
-      "impressions": 43,
-      "ctr": 2.33,
-      "position": 6.7
+      "impressions": 41,
+      "ctr": 2.44,
+      "position": 6.8
     },
     {
       "label": "le grain de sable saint gilles croix de vie",
       "clicks": 1,
-      "impressions": 211,
-      "ctr": 0.47,
-      "position": 7.0
+      "impressions": 202,
+      "ctr": 0.5,
+      "position": 7.1
+    },
+    {
+      "label": "le grand bal morlaix menu",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 3
     },
     {
       "label": "le grand four noirmoutier",
       "clicks": 1,
-      "impressions": 146,
-      "ctr": 0.68,
-      "position": 8.7
+      "impressions": 158,
+      "ctr": 0.63,
+      "position": 8.6
     },
     {
       "label": "le grand four noirmoutier menu",
       "clicks": 1,
-      "impressions": 41,
-      "ctr": 2.44,
-      "position": 11.5
+      "impressions": 40,
+      "ctr": 2.5,
+      "position": 11.6
     },
     {
       "label": "le grenier à sel",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 6
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 8.6
     },
     {
       "label": "le jardin des curés",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 11.11,
-      "position": 7.2
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 7.1
     },
     {
       "label": "le jt - cantine bistrot",
       "clicks": 1,
-      "impressions": 20,
-      "ctr": 5.0,
-      "position": 7.8
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 7.7
+    },
+    {
+      "label": "le jt saint nazaire",
+      "clicks": 1,
+      "impressions": 128,
+      "ctr": 0.78,
+      "position": 6.1
     },
     {
       "label": "le kashmir nantes menu",
@@ -2255,15 +2381,15 @@
     {
       "label": "le louis blanc nantes",
       "clicks": 1,
-      "impressions": 175,
+      "impressions": 174,
       "ctr": 0.57,
-      "position": 9.9
+      "position": 9.8
     },
     {
       "label": "le manoir de la mortière menu",
       "clicks": 1,
-      "impressions": 63,
-      "ctr": 1.59,
+      "impressions": 62,
+      "ctr": 1.61,
       "position": 7.9
     },
     {
@@ -2276,30 +2402,30 @@
     {
       "label": "le mas des oliviers nantes",
       "clicks": 1,
-      "impressions": 232,
-      "ctr": 0.43,
-      "position": 9.5
+      "impressions": 257,
+      "ctr": 0.39,
+      "position": 9.4
     },
     {
       "label": "le mas des oliviers saint herblain",
       "clicks": 1,
-      "impressions": 180,
-      "ctr": 0.56,
-      "position": 9.7
+      "impressions": 184,
+      "ctr": 0.54,
+      "position": 9.6
     },
     {
       "label": "le panem",
       "clicks": 1,
-      "impressions": 56,
-      "ctr": 1.79,
+      "impressions": 55,
+      "ctr": 1.82,
       "position": 9.3
     },
     {
       "label": "le petit charly",
       "clicks": 1,
-      "impressions": 35,
-      "ctr": 2.86,
-      "position": 7.2
+      "impressions": 39,
+      "ctr": 2.56,
+      "position": 7.1
     },
     {
       "label": "le petit goinfre menu prix",
@@ -2318,22 +2444,22 @@
     {
       "label": "le petit nakama nantes",
       "clicks": 1,
-      "impressions": 349,
+      "impressions": 344,
       "ctr": 0.29,
       "position": 9.0
     },
     {
       "label": "le pouliguen restaurant",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 1
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 1.3
     },
     {
       "label": "le poussin rouge avis",
       "clicks": 1,
-      "impressions": 83,
-      "ctr": 1.2,
+      "impressions": 84,
+      "ctr": 1.19,
       "position": 4.9
     },
     {
@@ -2346,30 +2472,37 @@
     {
       "label": "le romarin sautron",
       "clicks": 1,
-      "impressions": 49,
-      "ctr": 2.04,
-      "position": 10.1
+      "impressions": 51,
+      "ctr": 1.96,
+      "position": 10.0
+    },
+    {
+      "label": "le saint louis dinan",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": 4.17,
+      "position": 7.1
     },
     {
       "label": "le saint-christophe hôtel restaurant bar salon de thé la baule photos",
       "clicks": 1,
-      "impressions": 48,
-      "ctr": 2.08,
+      "impressions": 50,
+      "ctr": 2.0,
       "position": 9.5
     },
     {
       "label": "le select enoteca",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 3.7,
-      "position": 6.8
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 6.6
     },
     {
       "label": "le select nantes",
       "clicks": 1,
-      "impressions": 159,
+      "impressions": 158,
       "ctr": 0.63,
-      "position": 8.4
+      "position": 8.3
     },
     {
       "label": "le tire fesses restaurant",
@@ -2381,37 +2514,37 @@
     {
       "label": "le tova",
       "clicks": 1,
-      "impressions": 47,
-      "ctr": 2.13,
-      "position": 8.4
+      "impressions": 46,
+      "ctr": 2.17,
+      "position": 8.3
     },
     {
       "label": "le tova la baule",
       "clicks": 1,
-      "impressions": 67,
-      "ctr": 1.49,
+      "impressions": 65,
+      "ctr": 1.54,
       "position": 7.0
     },
     {
       "label": "le trianon saumur",
       "clicks": 1,
-      "impressions": 31,
-      "ctr": 3.23,
-      "position": 8.3
+      "impressions": 36,
+      "ctr": 2.78,
+      "position": 8.4
     },
     {
       "label": "les 3 brasseurs st seb",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 12.5
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 11.2
     },
     {
       "label": "les cadets photos",
       "clicks": 1,
-      "impressions": 20,
-      "ctr": 5.0,
-      "position": 7.2
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 7.1
     },
     {
       "label": "les chants d avril nantes",
@@ -2423,22 +2556,22 @@
     {
       "label": "les chants d'avril",
       "clicks": 1,
-      "impressions": 106,
-      "ctr": 0.94,
-      "position": 10.4
+      "impressions": 115,
+      "ctr": 0.87,
+      "position": 10.3
     },
     {
       "label": "les copains d'abord restaurant la baule",
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 3.57,
-      "position": 10.3
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 10.2
     },
     {
       "label": "les filles de la cote",
       "clicks": 1,
-      "impressions": 100,
-      "ctr": 1.0,
+      "impressions": 104,
+      "ctr": 0.96,
       "position": 9.2
     },
     {
@@ -2451,9 +2584,9 @@
     {
       "label": "les gens heureux tours",
       "clicks": 1,
-      "impressions": 69,
-      "ctr": 1.45,
-      "position": 11.9
+      "impressions": 101,
+      "ctr": 0.99,
+      "position": 11.8
     },
     {
       "label": "les meilleurs restaurants de caen",
@@ -2465,21 +2598,21 @@
     {
       "label": "les pedzouilles se re'beef",
       "clicks": 1,
-      "impressions": 74,
-      "ctr": 1.35,
-      "position": 7.9
+      "impressions": 79,
+      "ctr": 1.27,
+      "position": 8.0
     },
     {
       "label": "lideal nantes",
       "clicks": 1,
-      "impressions": 350,
+      "impressions": 347,
       "ctr": 0.29,
       "position": 7.2
     },
     {
       "label": "little william",
       "clicks": 1,
-      "impressions": 340,
+      "impressions": 348,
       "ctr": 0.29,
       "position": 7.5
     },
@@ -2514,23 +2647,23 @@
     {
       "label": "magari bistrot nantes",
       "clicks": 1,
-      "impressions": 71,
-      "ctr": 1.41,
-      "position": 6.0
+      "impressions": 62,
+      "ctr": 1.61,
+      "position": 5.7
     },
     {
       "label": "mahi mahi saint gilles croix de vie",
       "clicks": 1,
-      "impressions": 156,
-      "ctr": 0.64,
-      "position": 7.6
+      "impressions": 162,
+      "ctr": 0.62,
+      "position": 7.7
     },
     {
       "label": "maison bagarre nantes",
       "clicks": 1,
       "impressions": 66,
       "ctr": 1.52,
-      "position": 6.0
+      "position": 5.9
     },
     {
       "label": "mamatte nantes commerce - café & brunch photos",
@@ -2542,16 +2675,16 @@
     {
       "label": "mamie bigoude nantes",
       "clicks": 1,
-      "impressions": 469,
-      "ctr": 0.21,
-      "position": 10.0
+      "impressions": 492,
+      "ctr": 0.2,
+      "position": 10.1
     },
     {
       "label": "mamie nenette",
       "clicks": 1,
-      "impressions": 51,
-      "ctr": 1.96,
-      "position": 9.4
+      "impressions": 55,
+      "ctr": 1.82,
+      "position": 9.3
     },
     {
       "label": "manger a tours",
@@ -2563,16 +2696,16 @@
     {
       "label": "marinette trouville",
       "clicks": 1,
-      "impressions": 266,
-      "ctr": 0.38,
+      "impressions": 277,
+      "ctr": 0.36,
       "position": 8.3
     },
     {
       "label": "mas des oliviers nantes",
       "clicks": 1,
-      "impressions": 46,
-      "ctr": 2.17,
-      "position": 10.2
+      "impressions": 54,
+      "ctr": 1.85,
+      "position": 10.0
     },
     {
       "label": "meiga nantes",
@@ -2584,37 +2717,37 @@
     {
       "label": "meilleur brunch nantes",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
-      "position": 18.1
+      "impressions": 9,
+      "ctr": 11.11,
+      "position": 20
     },
     {
       "label": "meilleur restaurant angers",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
-      "position": 16.2
+      "impressions": 12,
+      "ctr": 8.33,
+      "position": 15.3
     },
     {
       "label": "meilleur restaurant brest",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 3.7,
-      "position": 10.1
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 9.8
     },
     {
       "label": "meilleur restaurant caen",
       "clicks": 1,
-      "impressions": 38,
-      "ctr": 2.63,
+      "impressions": 45,
+      "ctr": 2.22,
       "position": 8.4
     },
     {
       "label": "meilleur restaurant indien nantes",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.69,
-      "position": 9.8
+      "impressions": 15,
+      "ctr": 6.67,
+      "position": 9.9
     },
     {
       "label": "meilleur restaurant le pouliguen",
@@ -2626,16 +2759,16 @@
     {
       "label": "meilleur restaurant pays basque",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.69,
-      "position": 13
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 12.1
     },
     {
       "label": "meilleur restaurant rennes",
       "clicks": 1,
-      "impressions": 60,
-      "ctr": 1.67,
-      "position": 9.0
+      "impressions": 69,
+      "ctr": 1.45,
+      "position": 9.2
     },
     {
       "label": "meilleur restaurant saint-gilles-croix-de-vie",
@@ -2647,9 +2780,16 @@
     {
       "label": "meilleur restaurant tours",
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 3.57,
-      "position": 8.7
+      "impressions": 37,
+      "ctr": 2.7,
+      "position": 8.6
+    },
+    {
+      "label": "meilleure pizzeria angers",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 10.7
     },
     {
       "label": "meilleurs burgers nantes",
@@ -2666,6 +2806,13 @@
       "position": 10.8
     },
     {
+      "label": "meilleurs restaurant tours",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 6
+    },
+    {
       "label": "meilleurs restaurants brest et alentours",
       "clicks": 1,
       "impressions": 1,
@@ -2673,25 +2820,25 @@
       "position": 9
     },
     {
-      "label": "meilleurs restaurants nantes",
-      "clicks": 1,
-      "impressions": 41,
-      "ctr": 2.44,
-      "position": 8.9
-    },
-    {
       "label": "melbourne coffee",
       "clicks": 1,
-      "impressions": 228,
-      "ctr": 0.44,
-      "position": 7.9
+      "impressions": 223,
+      "ctr": 0.45,
+      "position": 7.8
     },
     {
       "label": "menu cantine sautron",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.69,
-      "position": 9.8
+      "impressions": 15,
+      "ctr": 6.67,
+      "position": 10
+    },
+    {
+      "label": "menu de au g'retz des saisons",
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 3.57,
+      "position": 8.6
     },
     {
       "label": "menu de bouillon paradis",
@@ -2703,23 +2850,23 @@
     {
       "label": "menu de kalouna",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 6.3
+      "impressions": 24,
+      "ctr": 4.17,
+      "position": 6.4
     },
     {
       "label": "menu de la grange - restaurant bar / saint révérend",
       "clicks": 1,
-      "impressions": 71,
-      "ctr": 1.41,
-      "position": 5.2
+      "impressions": 66,
+      "ctr": 1.52,
+      "position": 5.3
     },
     {
       "label": "menu de la grange restaurant spectacles événementiel saint révérend",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.69,
-      "position": 10.2
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 10.5
     },
     {
       "label": "menu de le manoir de la mortière",
@@ -2738,15 +2885,15 @@
     {
       "label": "menu de magari nantes",
       "clicks": 1,
-      "impressions": 53,
-      "ctr": 1.89,
-      "position": 3.9
+      "impressions": 57,
+      "ctr": 1.75,
+      "position": 3.8
     },
     {
       "label": "menu de quartier libre restaurant nantes",
       "clicks": 1,
-      "impressions": 30,
-      "ctr": 3.33,
+      "impressions": 29,
+      "ctr": 3.45,
       "position": 5.2
     },
     {
@@ -2759,9 +2906,16 @@
     {
       "label": "menu de thamaris",
       "clicks": 1,
-      "impressions": 82,
-      "ctr": 1.22,
+      "impressions": 78,
+      "ctr": 1.28,
       "position": 6.8
+    },
+    {
+      "label": "menu de à la parisienne",
+      "clicks": 1,
+      "impressions": 74,
+      "ctr": 1.35,
+      "position": 10.6
     },
     {
       "label": "menu restaurant le grand four noirmoutier",
@@ -2773,7 +2927,7 @@
     {
       "label": "mesopotamia 2",
       "clicks": 1,
-      "impressions": 381,
+      "impressions": 386,
       "ctr": 0.26,
       "position": 5.2
     },
@@ -2787,15 +2941,15 @@
     {
       "label": "moia nantes",
       "clicks": 1,
-      "impressions": 53,
-      "ctr": 1.89,
-      "position": 8.2
+      "impressions": 55,
+      "ctr": 1.82,
+      "position": 8.1
     },
     {
       "label": "moulerie de la gare saint gilles croix de vie",
       "clicks": 1,
-      "impressions": 33,
-      "ctr": 3.03,
+      "impressions": 31,
+      "ctr": 3.23,
       "position": 9
     },
     {
@@ -2808,15 +2962,15 @@
     {
       "label": "myoko",
       "clicks": 1,
-      "impressions": 279,
-      "ctr": 0.36,
+      "impressions": 303,
+      "ctr": 0.33,
       "position": 9.2
     },
     {
       "label": "naniwa nantes",
       "clicks": 1,
-      "impressions": 269,
-      "ctr": 0.37,
+      "impressions": 265,
+      "ctr": 0.38,
       "position": 9.4
     },
     {
@@ -2829,50 +2983,50 @@
     {
       "label": "numero 10 la trattoria",
       "clicks": 1,
-      "impressions": 49,
-      "ctr": 2.04,
-      "position": 8.1
+      "impressions": 73,
+      "ctr": 1.37,
+      "position": 7.8
+    },
+    {
+      "label": "numero 10 trattoria",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 33.33,
+      "position": 9.3
     },
     {
       "label": "o bistrot gourmand sautron",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 9.09,
-      "position": 7.2
+      "impressions": 13,
+      "ctr": 7.69,
+      "position": 6.9
     },
     {
       "label": "o gout du temple",
       "clicks": 1,
-      "impressions": 265,
-      "ctr": 0.38,
+      "impressions": 275,
+      "ctr": 0.36,
       "position": 6.7
     },
     {
       "label": "o quatre saisons coueron",
       "clicks": 1,
-      "impressions": 29,
-      "ctr": 3.45,
-      "position": 6.8
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 6.7
     },
     {
       "label": "oh k fee",
       "clicks": 1,
-      "impressions": 138,
-      "ctr": 0.72,
+      "impressions": 140,
+      "ctr": 0.71,
       "position": 9.7
-    },
-    {
-      "label": "oh kfée d'mj",
-      "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.14,
-      "position": 10.6
     },
     {
       "label": "oneul",
       "clicks": 1,
-      "impressions": 223,
-      "ctr": 0.45,
+      "impressions": 228,
+      "ctr": 0.44,
       "position": 7.1
     },
     {
@@ -2892,15 +3046,15 @@
     {
       "label": "ou manger a nantes",
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 6.67,
-      "position": 16.9
+      "impressions": 19,
+      "ctr": 5.26,
+      "position": 16.1
     },
     {
       "label": "ou manger a royan",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
+      "impressions": 11,
+      "ctr": 9.09,
       "position": 6.9
     },
     {
@@ -2909,6 +3063,13 @@
       "impressions": 3,
       "ctr": 33.33,
       "position": 6
+    },
+    {
+      "label": "oui",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 5.0,
+      "position": 3.8
     },
     {
       "label": "oui a nantes",
@@ -2920,9 +3081,9 @@
     {
       "label": "outil de réservation restaurant",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 14.29,
-      "position": 2
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 2.4
     },
     {
       "label": "outil reservation restaurant",
@@ -2941,9 +3102,9 @@
     {
       "label": "pedzouilles",
       "clicks": 1,
-      "impressions": 87,
-      "ctr": 1.15,
-      "position": 9.0
+      "impressions": 91,
+      "ctr": 1.1,
+      "position": 9
     },
     {
       "label": "perle d'iode avis",
@@ -2962,9 +3123,9 @@
     {
       "label": "pho nantes",
       "clicks": 1,
-      "impressions": 117,
-      "ctr": 0.85,
-      "position": 7.6
+      "impressions": 123,
+      "ctr": 0.81,
+      "position": 7.5
     },
     {
       "label": "photos de amara anglet",
@@ -2976,8 +3137,8 @@
     {
       "label": "photos de la grange - restaurant bar / saint révérend",
       "clicks": 1,
-      "impressions": 40,
-      "ctr": 2.5,
+      "impressions": 39,
+      "ctr": 2.56,
       "position": 4.6
     },
     {
@@ -2997,30 +3158,37 @@
     {
       "label": "photos de tirefesses bouguenais",
       "clicks": 1,
-      "impressions": 125,
-      "ctr": 0.8,
-      "position": 9.7
+      "impressions": 132,
+      "ctr": 0.76,
+      "position": 9.8
     },
     {
       "label": "phở minh",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 4.8
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 3.5
+    },
+    {
+      "label": "pilgrim nantes",
+      "clicks": 1,
+      "impressions": 59,
+      "ctr": 1.69,
+      "position": 11.4
     },
     {
       "label": "pipette restaurant",
       "clicks": 1,
-      "impressions": 195,
-      "ctr": 0.51,
-      "position": 9.2
+      "impressions": 213,
+      "ctr": 0.47,
+      "position": 9.1
     },
     {
       "label": "pizzeria le temple de bretagne",
       "clicks": 1,
-      "impressions": 47,
-      "ctr": 2.13,
-      "position": 5.2
+      "impressions": 52,
+      "ctr": 1.92,
+      "position": 5.4
     },
     {
       "label": "pizzeria nantes centre ville",
@@ -3032,8 +3200,8 @@
     {
       "label": "pizzeria pirouette nantes",
       "clicks": 1,
-      "impressions": 92,
-      "ctr": 1.09,
+      "impressions": 86,
+      "ctr": 1.16,
       "position": 9.5
     },
     {
@@ -3060,30 +3228,37 @@
     {
       "label": "pub irlandais nantes",
       "clicks": 1,
-      "impressions": 101,
-      "ctr": 0.99,
+      "impressions": 98,
+      "ctr": 1.02,
       "position": 10.4
     },
     {
       "label": "pub nantes",
       "clicks": 1,
-      "impressions": 153,
-      "ctr": 0.65,
+      "impressions": 157,
+      "ctr": 0.64,
       "position": 7.8
+    },
+    {
+      "label": "pur jus nantes",
+      "clicks": 1,
+      "impressions": 676,
+      "ctr": 0.15,
+      "position": 7.4
     },
     {
       "label": "pur jus photos",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 14.29,
-      "position": 6.1
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 6.3
     },
     {
       "label": "reginella",
       "clicks": 1,
-      "impressions": 210,
-      "ctr": 0.48,
-      "position": 8.8
+      "impressions": 217,
+      "ctr": 0.46,
+      "position": 8.9
     },
     {
       "label": "restaurant a noel",
@@ -3095,9 +3270,9 @@
     {
       "label": "restaurant almarea avis",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 6.5
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 6.4
     },
     {
       "label": "restaurant autour de morlaix",
@@ -3109,9 +3284,16 @@
     {
       "label": "restaurant baia nantes",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 4.0,
-      "position": 10.2
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 10.0
+    },
+    {
+      "label": "restaurant bordeaux pas cher",
+      "clicks": 1,
+      "impressions": 65,
+      "ctr": 1.54,
+      "position": 10.7
     },
     {
       "label": "restaurant bouche a oreille",
@@ -3123,8 +3305,8 @@
     {
       "label": "restaurant bouffay nantes",
       "clicks": 1,
-      "impressions": 112,
-      "ctr": 0.89,
+      "impressions": 113,
+      "ctr": 0.88,
       "position": 8.2
     },
     {
@@ -3137,9 +3319,9 @@
     {
       "label": "restaurant brest les mieux notés",
       "clicks": 1,
-      "impressions": 47,
-      "ctr": 2.13,
-      "position": 8.6
+      "impressions": 53,
+      "ctr": 1.89,
+      "position": 8.8
     },
     {
       "label": "restaurant brest ouvert dimanche soir",
@@ -3163,11 +3345,18 @@
       "position": 5.6
     },
     {
+      "label": "restaurant centre ville du mans",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 5.6
+    },
+    {
       "label": "restaurant centre ville la rochelle",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 11.11,
-      "position": 8
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 7.9
     },
     {
       "label": "restaurant champs de mars nantes",
@@ -3177,11 +3366,18 @@
       "position": 5.9
     },
     {
+      "label": "restaurant circus",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 7.69,
+      "position": 9.4
+    },
+    {
       "label": "restaurant cote fleurie",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 7
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 6.6
     },
     {
       "label": "restaurant côté mer à cancale",
@@ -3193,8 +3389,8 @@
     {
       "label": "restaurant de la vallée clisson",
       "clicks": 1,
-      "impressions": 366,
-      "ctr": 0.27,
+      "impressions": 360,
+      "ctr": 0.28,
       "position": 7.9
     },
     {
@@ -3221,16 +3417,16 @@
     {
       "label": "restaurant ernest reze",
       "clicks": 1,
-      "impressions": 75,
-      "ctr": 1.33,
-      "position": 8.7
+      "impressions": 82,
+      "ctr": 1.22,
+      "position": 9.0
     },
     {
       "label": "restaurant ferveur saint sébastien sur loire",
       "clicks": 1,
-      "impressions": 75,
-      "ctr": 1.33,
-      "position": 11.3
+      "impressions": 74,
+      "ctr": 1.35,
+      "position": 11.4
     },
     {
       "label": "restaurant feu de bois",
@@ -3240,17 +3436,24 @@
       "position": 5
     },
     {
+      "label": "restaurant forum orvault",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 7.1
+    },
+    {
       "label": "restaurant fragment rochefort",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 4.76,
-      "position": 11.1
+      "impressions": 23,
+      "ctr": 4.35,
+      "position": 10.9
     },
     {
       "label": "restaurant fruits de mer saint malo",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.14,
+      "impressions": 15,
+      "ctr": 6.67,
       "position": 5.6
     },
     {
@@ -3275,6 +3478,13 @@
       "position": 9.8
     },
     {
+      "label": "restaurant gastronomique tours ouvert le dimanche",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 8
+    },
+    {
       "label": "restaurant halal saint sebastien sur loire",
       "clicks": 1,
       "impressions": 28,
@@ -3284,9 +3494,16 @@
     {
       "label": "restaurant jean de la queue nantes",
       "clicks": 1,
-      "impressions": 54,
-      "ctr": 1.85,
-      "position": 7.0
+      "impressions": 51,
+      "ctr": 1.96,
+      "position": 6.9
+    },
+    {
+      "label": "restaurant jt saint nazaire",
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 5.56,
+      "position": 8.5
     },
     {
       "label": "restaurant l etier",
@@ -3298,8 +3515,8 @@
     {
       "label": "restaurant l'idéal",
       "clicks": 1,
-      "impressions": 65,
-      "ctr": 1.54,
+      "impressions": 64,
+      "ctr": 1.56,
       "position": 8.1
     },
     {
@@ -3312,37 +3529,37 @@
     {
       "label": "restaurant la chaumière cesson",
       "clicks": 1,
-      "impressions": 17,
-      "ctr": 5.88,
-      "position": 8.2
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 8.3
     },
     {
       "label": "restaurant la corniche saint palais sur mer",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
-      "position": 6.2
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 6.3
     },
     {
       "label": "restaurant la grange",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 4.35,
-      "position": 6.0
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 6.3
     },
     {
       "label": "restaurant la grignotière",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 8.33,
-      "position": 14.9
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 15.3
     },
     {
       "label": "restaurant la parenthèse",
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 3.57,
-      "position": 7.3
+      "impressions": 31,
+      "ctr": 3.23,
+      "position": 7.2
     },
     {
       "label": "restaurant la peau de vache",
@@ -3354,37 +3571,37 @@
     {
       "label": "restaurant la rivière basse goulaine",
       "clicks": 1,
-      "impressions": 111,
-      "ctr": 0.9,
-      "position": 7.5
+      "impressions": 113,
+      "ctr": 0.88,
+      "position": 7.4
     },
     {
       "label": "restaurant la rochelle ouvert lundi",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 8
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 10.7
     },
     {
       "label": "restaurant la table des bons vivants - sainte luce, nantes",
       "clicks": 1,
-      "impressions": 101,
-      "ctr": 0.99,
-      "position": 8.2
+      "impressions": 117,
+      "ctr": 0.85,
+      "position": 8.3
     },
     {
       "label": "restaurant la vache nantaise",
       "clicks": 1,
-      "impressions": 35,
-      "ctr": 2.86,
+      "impressions": 39,
+      "ctr": 2.56,
       "position": 10.7
     },
     {
       "label": "restaurant la vallée clisson",
       "clicks": 1,
-      "impressions": 221,
-      "ctr": 0.45,
-      "position": 8.5
+      "impressions": 218,
+      "ctr": 0.46,
+      "position": 8.6
     },
     {
       "label": "restaurant le 1201 l abbaye de villeneuve",
@@ -3403,23 +3620,16 @@
     {
       "label": "restaurant le grain de folie pornichet",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 12
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 12.1
     },
     {
       "label": "restaurant le mans",
       "clicks": 1,
-      "impressions": 109,
-      "ctr": 0.92,
-      "position": 15.2
-    },
-    {
-      "label": "restaurant le mans centre ville",
-      "clicks": 1,
-      "impressions": 159,
-      "ctr": 0.63,
-      "position": 7.1
+      "impressions": 126,
+      "ctr": 0.79,
+      "position": 16.1
     },
     {
       "label": "restaurant le mans dimanche midi",
@@ -3431,16 +3641,16 @@
     {
       "label": "restaurant le mans ouvert le lundi",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 5.4
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 11.1
     },
     {
       "label": "restaurant le mans pas cher et bon",
       "clicks": 1,
-      "impressions": 20,
-      "ctr": 5.0,
-      "position": 7.5
+      "impressions": 26,
+      "ctr": 3.85,
+      "position": 7.8
     },
     {
       "label": "restaurant le nina la baule",
@@ -3466,16 +3676,16 @@
     {
       "label": "restaurant le romarin",
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 4.17,
-      "position": 9.0
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 8.9
     },
     {
       "label": "restaurant les bons vivants vertou",
       "clicks": 1,
-      "impressions": 94,
-      "ctr": 1.06,
-      "position": 9.7
+      "impressions": 93,
+      "ctr": 1.08,
+      "position": 9.6
     },
     {
       "label": "restaurant les bons vivants vertou menu",
@@ -3487,9 +3697,9 @@
     {
       "label": "restaurant les cabines saint gilles croix de vie",
       "clicks": 1,
-      "impressions": 126,
-      "ctr": 0.79,
-      "position": 9.5
+      "impressions": 128,
+      "ctr": 0.78,
+      "position": 9.4
     },
     {
       "label": "restaurant les filles de la cote nantes",
@@ -3501,8 +3711,8 @@
     {
       "label": "restaurant les moutiers en retz",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 14.29,
+      "impressions": 6,
+      "ctr": 16.67,
       "position": 1
     },
     {
@@ -3511,6 +3721,13 @@
       "impressions": 3,
       "ctr": 33.33,
       "position": 11.7
+    },
+    {
+      "label": "restaurant libanais chambray les tours",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 6
     },
     {
       "label": "restaurant libanais nantes centre",
@@ -3529,44 +3746,44 @@
     {
       "label": "restaurant mauves sur loire",
       "clicks": 1,
-      "impressions": 54,
-      "ctr": 1.85,
-      "position": 6.0
+      "impressions": 57,
+      "ctr": 1.75,
+      "position": 5.9
     },
     {
       "label": "restaurant mexicain nantes",
       "clicks": 1,
-      "impressions": 92,
-      "ctr": 1.09,
+      "impressions": 99,
+      "ctr": 1.01,
       "position": 7.4
     },
     {
       "label": "restaurant moules saint gilles croix de vie",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 12.5,
-      "position": 8.8
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 9.2
     },
     {
       "label": "restaurant nantes",
       "clicks": 1,
-      "impressions": 65,
-      "ctr": 1.54,
-      "position": 16.2
+      "impressions": 77,
+      "ctr": 1.3,
+      "position": 15.5
     },
     {
       "label": "restaurant nantes 31 decembre",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 7.8
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 8
     },
     {
       "label": "restaurant nantes bistronomique",
       "clicks": 1,
-      "impressions": 29,
-      "ctr": 3.45,
-      "position": 8.2
+      "impressions": 31,
+      "ctr": 3.23,
+      "position": 8.3
     },
     {
       "label": "restaurant nantes dimanche midi",
@@ -3585,9 +3802,9 @@
     {
       "label": "restaurant nantes pas cher",
       "clicks": 1,
-      "impressions": 33,
-      "ctr": 3.03,
-      "position": 11
+      "impressions": 35,
+      "ctr": 2.86,
+      "position": 10.9
     },
     {
       "label": "restaurant nouvel an 2026 nantes",
@@ -3599,9 +3816,9 @@
     {
       "label": "restaurant nouvel an nantes",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.14,
-      "position": 8.2
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 9.3
     },
     {
       "label": "restaurant ocean anglet",
@@ -3655,9 +3872,9 @@
     {
       "label": "restaurant pays basque",
       "clicks": 1,
-      "impressions": 34,
-      "ctr": 2.94,
-      "position": 27.1
+      "impressions": 43,
+      "ctr": 2.33,
+      "position": 27.8
     },
     {
       "label": "restaurant place du commerce nantes",
@@ -3669,8 +3886,8 @@
     {
       "label": "restaurant pornichet",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 4.55,
+      "impressions": 27,
+      "ctr": 3.7,
       "position": 1.2
     },
     {
@@ -3683,30 +3900,30 @@
     {
       "label": "restaurant quartier libre nantes",
       "clicks": 1,
-      "impressions": 38,
-      "ctr": 2.63,
-      "position": 8.6
+      "impressions": 43,
+      "ctr": 2.33,
+      "position": 8.5
     },
     {
       "label": "restaurant quimper centre ville les mieux notes",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 11.11,
-      "position": 9.8
+      "impressions": 11,
+      "ctr": 9.09,
+      "position": 9.5
     },
     {
       "label": "restaurant rennes centre ville",
       "clicks": 1,
-      "impressions": 39,
-      "ctr": 2.56,
-      "position": 8.8
+      "impressions": 48,
+      "ctr": 2.08,
+      "position": 8.9
     },
     {
       "label": "restaurant rennes dimanche",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 8.8
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 16.9
     },
     {
       "label": "restaurant rennes les mieux notés abordable",
@@ -3725,30 +3942,23 @@
     {
       "label": "restaurant route de vannes",
       "clicks": 1,
-      "impressions": 39,
-      "ctr": 2.56,
+      "impressions": 37,
+      "ctr": 2.7,
       "position": 12.1
-    },
-    {
-      "label": "restaurant saumur",
-      "clicks": 1,
-      "impressions": 99,
-      "ctr": 1.01,
-      "position": 11.7
     },
     {
       "label": "restaurant st reverend 85220",
       "clicks": 1,
-      "impressions": 18,
-      "ctr": 5.56,
-      "position": 9.2
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 9.1
     },
     {
       "label": "restaurant tel père tel fils vertou",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.14,
-      "position": 9.8
+      "impressions": 18,
+      "ctr": 5.56,
+      "position": 10.1
     },
     {
       "label": "restaurant thouaré sur loire",
@@ -3765,11 +3975,25 @@
       "position": 9.6
     },
     {
+      "label": "restaurant tours centre",
+      "clicks": 1,
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 18.0
+    },
+    {
       "label": "restaurant tours centre ville",
       "clicks": 1,
-      "impressions": 81,
-      "ctr": 1.23,
+      "impressions": 95,
+      "ctr": 1.05,
       "position": 9.9
+    },
+    {
+      "label": "restaurant tours centre ville les mieux notes",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 7.4
     },
     {
       "label": "restaurant tours ouvert dimanche",
@@ -3781,9 +4005,9 @@
     {
       "label": "restaurant tours ouvert le lundi soir",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 6.6
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 6.7
     },
     {
       "label": "restaurant turc nantes",
@@ -3795,16 +4019,23 @@
     {
       "label": "restaurant turc saint herblain",
       "clicks": 1,
-      "impressions": 60,
-      "ctr": 1.67,
-      "position": 11.7
+      "impressions": 63,
+      "ctr": 1.59,
+      "position": 11.6
+    },
+    {
+      "label": "restaurant vannes centre ville",
+      "clicks": 1,
+      "impressions": 68,
+      "ctr": 1.47,
+      "position": 8.9
     },
     {
       "label": "restaurant vannes vieille ville",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.69,
-      "position": 12.2
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 11.5
     },
     {
       "label": "restaurant vatel nantes avis",
@@ -3812,6 +4043,13 @@
       "impressions": 21,
       "ctr": 4.76,
       "position": 8.9
+    },
+    {
+      "label": "restaurant vegan tours",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 7.69,
+      "position": 11.9
     },
     {
       "label": "restaurant villa mon rêve photos",
@@ -3823,9 +4061,9 @@
     {
       "label": "restaurant végétarien bordeaux",
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 33.33,
-      "position": 11.3
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 11.1
     },
     {
       "label": "restaurant à rennes les mieux notés",
@@ -3837,9 +4075,9 @@
     {
       "label": "restaurants le mans",
       "clicks": 1,
-      "impressions": 35,
-      "ctr": 2.86,
-      "position": 11.8
+      "impressions": 41,
+      "ctr": 2.44,
+      "position": 12.1
     },
     {
       "label": "restaurants lorient centre",
@@ -3858,9 +4096,9 @@
     {
       "label": "restaurants vannes centre ville",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 8.5
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 8.8
     },
     {
       "label": "restaurateur",
@@ -3891,18 +4129,32 @@
       "position": 1.4
     },
     {
+      "label": "saint valentin restaurant",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 5
+    },
+    {
       "label": "santosha bayonne avis",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 4.76,
-      "position": 5.6
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 5.4
     },
     {
       "label": "select nantes",
       "clicks": 1,
-      "impressions": 35,
-      "ctr": 2.86,
+      "impressions": 37,
+      "ctr": 2.7,
       "position": 7.0
+    },
+    {
+      "label": "singe en hiver bordeaux",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 5.1
     },
     {
       "label": "sorya nantes menu",
@@ -3914,16 +4166,30 @@
     {
       "label": "sushi nantes centre ville",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 8.5
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 8.2
     },
     {
-      "label": "système de réservation pour restaurant",
+      "label": "table de luc le mans",
       "clicks": 1,
-      "impressions": 52,
-      "ctr": 1.92,
-      "position": 1.2
+      "impressions": 23,
+      "ctr": 4.35,
+      "position": 9.0
+    },
+    {
+      "label": "tantina de burgos",
+      "clicks": 1,
+      "impressions": 59,
+      "ctr": 1.69,
+      "position": 8.8
+    },
+    {
+      "label": "tata bobun",
+      "clicks": 1,
+      "impressions": 503,
+      "ctr": 0.2,
+      "position": 9.4
     },
     {
       "label": "teatro italienne 32 pl. de la bilange, 49400 saumur",
@@ -3935,8 +4201,8 @@
     {
       "label": "the garden brunch nantes",
       "clicks": 1,
-      "impressions": 129,
-      "ctr": 0.78,
+      "impressions": 131,
+      "ctr": 0.76,
       "position": 10.1
     },
     {
@@ -3949,7 +4215,7 @@
     {
       "label": "thelma nantes",
       "clicks": 1,
-      "impressions": 618,
+      "impressions": 643,
       "ctr": 0.16,
       "position": 10.3
     },
@@ -3970,15 +4236,15 @@
     {
       "label": "tierra maya nantes",
       "clicks": 1,
-      "impressions": 80,
-      "ctr": 1.25,
+      "impressions": 83,
+      "ctr": 1.2,
       "position": 8.1
     },
     {
       "label": "tirefesses bouguenais photos",
       "clicks": 1,
-      "impressions": 104,
-      "ctr": 0.96,
+      "impressions": 112,
+      "ctr": 0.89,
       "position": 9.2
     },
     {
@@ -3991,23 +4257,30 @@
     {
       "label": "uchronie nantes",
       "clicks": 1,
-      "impressions": 97,
-      "ctr": 1.03,
-      "position": 8.5
+      "impressions": 102,
+      "ctr": 0.98,
+      "position": 8.6
     },
     {
       "label": "uchronie restaurant",
       "clicks": 1,
-      "impressions": 207,
-      "ctr": 0.48,
+      "impressions": 225,
+      "ctr": 0.44,
       "position": 10.7
     },
     {
       "label": "un pavé dans la vigne nantes",
       "clicks": 1,
-      "impressions": 28,
-      "ctr": 3.57,
-      "position": 9.6
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 9.7
+    },
+    {
+      "label": "un singe en hiver restaurant bordeaux",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 5.0,
+      "position": 3.1
     },
     {
       "label": "valentina reze",
@@ -4033,9 +4306,9 @@
     {
       "label": "\"restaurant \"\"le 16\"\" saint-nazaire\"",
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 51,
       "ctr": 0,
-      "position": 16.8
+      "position": 16.5
     },
     {
       "label": "1 boulevard alexandre millerand",
@@ -4075,9 +4348,9 @@
     {
       "label": "1 rue baron 44000 nantes",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5.7
+      "position": 4
     },
     {
       "label": "1 rue baron nantes",
@@ -4131,7 +4404,7 @@
     {
       "label": "10 rue des trois croissants 44000 nantes",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
       "position": 7.7
     },
@@ -4229,9 +4502,9 @@
     {
       "label": "122 route de paris 44980 sainte-luce-sur-loire",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 23,
       "ctr": 0,
-      "position": 6.9
+      "position": 6.8
     },
     {
       "label": "14 avenue",
@@ -4239,13 +4512,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "label": "14 avenue carnot",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19
     },
     {
       "label": "14 avenue photos",
@@ -4264,9 +4530,9 @@
     {
       "label": "14 rue beauregard nantes",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 10.4
+      "position": 9.9
     },
     {
       "label": "14 rue de mayence nantes",
@@ -4339,11 +4605,18 @@
       "position": 10.3
     },
     {
-      "label": "155 route de gachet 44300 nantes",
+      "label": "15 rue louis blanc",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8.5
+      "position": 6.5
+    },
+    {
+      "label": "155 route de gachet 44300 nantes",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 30.3
     },
     {
       "label": "16 restaurant",
@@ -4495,14 +4768,14 @@
     {
       "label": "2 pote au feu",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 8,
       "ctr": 0,
-      "position": 4.7
+      "position": 7.8
     },
     {
       "label": "2 potes au feu",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 47,
       "ctr": 0,
       "position": 9.4
     },
@@ -4523,9 +4796,9 @@
     {
       "label": "2 rue de la juiverie 44000 nantes",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 6,
       "ctr": 0,
-      "position": 6.7
+      "position": 8.8
     },
     {
       "label": "20 barbecue la baule",
@@ -4558,7 +4831,7 @@
     {
       "label": "20six fr",
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 45,
       "ctr": 0,
       "position": 9.1
     },
@@ -4600,16 +4873,16 @@
     {
       "label": "22 boulevard de berlin 44000 nantes",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6.1
+      "position": 6.2
     },
     {
       "label": "22 boulevard de berlin nantes",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 9,
       "ctr": 0,
-      "position": 6.4
+      "position": 6.7
     },
     {
       "label": "22 rue des carmes",
@@ -4663,9 +4936,9 @@
     {
       "label": "257 bar & restaurant",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 29,
       "ctr": 0,
-      "position": 8.4
+      "position": 8.5
     },
     {
       "label": "257 restaurant",
@@ -4691,9 +4964,9 @@
     {
       "label": "3 brasseurs",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 24,
       "ctr": 0,
-      "position": 6.6
+      "position": 6.8
     },
     {
       "label": "3 brasseurs halal",
@@ -4705,9 +4978,9 @@
     {
       "label": "3 brasseurs nantes",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 20.3
+      "position": 18
     },
     {
       "label": "3 brasseurs nantes - saint-sébastien-sur-loire reviews",
@@ -4796,9 +5069,9 @@
     {
       "label": "3 rue de la baclerie nantes",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 24,
       "ctr": 0,
-      "position": 9.4
+      "position": 9.5
     },
     {
       "label": "3 rue du pont sauvetout 44000 nantes",
@@ -4852,9 +5125,9 @@
     {
       "label": "4 rue de briord 44000 nantes",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 35,
       "ctr": 0,
-      "position": 5.4
+      "position": 5.8
     },
     {
       "label": "4 rue de colmar",
@@ -4869,6 +5142,13 @@
       "impressions": 14,
       "ctr": 0,
       "position": 8.1
+    },
+    {
+      "label": "4 rue de jemmapes 44000 nantes",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "label": "4 rue de la cornouaille 44300 nantes",
@@ -4915,9 +5195,9 @@
     {
       "label": "4 rue racine nantes",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.3
+      "position": 8
     },
     {
       "label": "4 saisons nantes",
@@ -5027,16 +5307,16 @@
     {
       "label": "500 nantes",
       "clicks": 0,
-      "impressions": 132,
+      "impressions": 134,
       "ctr": 0,
       "position": 6.7
     },
     {
       "label": "500 nantes restaurant",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8
+      "position": 7.9
     },
     {
       "label": "500 pizzeria",
@@ -5048,7 +5328,7 @@
     {
       "label": "500 restaurant nantes",
       "clicks": 0,
-      "impressions": 68,
+      "impressions": 72,
       "ctr": 0,
       "position": 7.0
     },
@@ -5069,9 +5349,9 @@
     {
       "label": "585",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9
+      "position": 9.4
     },
     {
       "label": "585 bordeaux",
@@ -5083,9 +5363,9 @@
     {
       "label": "585 restaurant",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 10
+      "position": 9.4
     },
     {
       "label": "585 restaurant bordeaux",
@@ -5251,7 +5531,7 @@
     {
       "label": "8 rue du charron 44800 saint-herblain",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 14,
       "ctr": 0,
       "position": 10.2
     },
@@ -5335,9 +5615,9 @@
     {
       "label": "a boire et a manger nantes",
       "clicks": 0,
-      "impressions": 74,
+      "impressions": 78,
       "ctr": 0,
-      "position": 8.4
+      "position": 8.3
     },
     {
       "label": "a boire et à manger nantes",
@@ -5377,7 +5657,7 @@
     {
       "label": "a contre courant cancale",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 33,
       "ctr": 0,
       "position": 8.2
     },
@@ -5398,9 +5678,9 @@
     {
       "label": "a fleur d eau douarnenez",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.2
+      "position": 7.7
     },
     {
       "label": "a fleur d'eau douarnenez",
@@ -5440,16 +5720,16 @@
     {
       "label": "a la ferme restaurant 16 all. des quatre chemins, 56870 baden",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 5
     },
     {
       "label": "a la libanaise",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 26,
       "ctr": 0,
-      "position": 6.6
+      "position": 6.8
     },
     {
       "label": "a la libanaise chambray",
@@ -5468,37 +5748,44 @@
     {
       "label": "a la libanaise saint avertin",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8
+      "position": 9
     },
     {
       "label": "a la libanaise tours",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
       "position": 6.1
     },
     {
       "label": "a la parisienne",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 17,
       "ctr": 0,
-      "position": 7.4
+      "position": 8.8
     },
     {
       "label": "a la parisienne nantes",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 33,
       "ctr": 0,
-      "position": 12.3
+      "position": 11.6
     },
     {
       "label": "a la parisienne saint herblain",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 18,
       "ctr": 0,
-      "position": 9
+      "position": 9.1
+    },
+    {
+      "label": "a la parisienne st herblain",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
     },
     {
       "label": "a la petite ruelle",
@@ -5566,7 +5853,7 @@
     {
       "label": "a poele nantes",
       "clicks": 0,
-      "impressions": 97,
+      "impressions": 99,
       "ctr": 0,
       "position": 6.3
     },
@@ -5615,23 +5902,23 @@
     {
       "label": "abbaye de villeneuve brasserie",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 19.7
+      "position": 11.5
     },
     {
       "label": "abbaye de villeneuve nantes",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 23,
       "ctr": 0,
       "position": 24.1
     },
     {
       "label": "abbaye de villeneuve restaurant",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 34.8
+      "position": 40.2
     },
     {
       "label": "abbaye villeneuve",
@@ -5643,9 +5930,9 @@
     {
       "label": "abeille gourmande",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7
+      "position": 8
     },
     {
       "label": "abidjan continue",
@@ -5676,18 +5963,25 @@
       "position": 7
     },
     {
+      "label": "aca belcier",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 43.5
+    },
+    {
+      "label": "acces client",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
       "label": "accords mets-vins",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 4
-    },
-    {
-      "label": "achat miel la baule",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 25
     },
     {
       "label": "acheter du miel la baule",
@@ -5697,25 +5991,18 @@
       "position": 20.6
     },
     {
-      "label": "acheter miel la baule",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 28
-    },
-    {
       "label": "act 21 saint avertin",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.5
+      "position": 10.2
     },
     {
       "label": "acte 21",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 35,
       "ctr": 0,
-      "position": 7.0
+      "position": 7.1
     },
     {
       "label": "acte 21 restaurant",
@@ -5727,9 +6014,16 @@
     {
       "label": "acte 21 saint avertin",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 23,
       "ctr": 0,
-      "position": 9.3
+      "position": 8.9
+    },
+    {
+      "label": "acte 21 st avertin",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
     },
     {
       "label": "adana kebab",
@@ -5804,9 +6098,9 @@
     {
       "label": "agape pizza",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 12,
       "ctr": 0,
-      "position": 8.6
+      "position": 8.8
     },
     {
       "label": "agape pizzeria",
@@ -5837,25 +6131,39 @@
       "position": 72
     },
     {
+      "label": "agua brest",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12
+    },
+    {
       "label": "ahpe",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 24,
       "ctr": 0,
       "position": 8.2
     },
     {
       "label": "ahpe biarritz",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 16,
       "ctr": 0,
-      "position": 9.1
+      "position": 8.6
     },
     {
       "label": "ahpe photos",
       "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.8
+    },
+    {
+      "label": "ahpe restaurant",
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8.5
+      "position": 11.5
     },
     {
       "label": "ailleurs restaurant",
@@ -5867,9 +6175,9 @@
     {
       "label": "ailleurs restaurant pornic",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9.6
+      "position": 9
     },
     {
       "label": "ainhoa etauliers",
@@ -5888,9 +6196,9 @@
     {
       "label": "ak shelter",
       "clicks": 0,
-      "impressions": 379,
+      "impressions": 391,
       "ctr": 0,
-      "position": 7.4
+      "position": 7.3
     },
     {
       "label": "ak shelter avis",
@@ -5902,14 +6210,14 @@
     {
       "label": "ak shelter barber",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 11
     },
     {
       "label": "ak shelter concert",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 17,
       "ctr": 0,
       "position": 8.8
     },
@@ -5944,16 +6252,16 @@
     {
       "label": "ak shelter st herblain",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 5
+      "position": 5.2
     },
     {
       "label": "ak shelters",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 5.8
+      "position": 5.4
     },
     {
       "label": "aka bar",
@@ -5965,7 +6273,7 @@
     {
       "label": "aka shelter",
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 59,
       "ctr": 0,
       "position": 6.3
     },
@@ -5986,9 +6294,9 @@
     {
       "label": "akaselter",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.3
     },
     {
       "label": "akshelter",
@@ -6000,7 +6308,7 @@
     {
       "label": "al shelter",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
       "position": 6.7
     },
@@ -6035,9 +6343,9 @@
     {
       "label": "albert's place treillières",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 31,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.3
     },
     {
       "label": "albert's restaurant",
@@ -6117,6 +6425,13 @@
       "position": 6.2
     },
     {
+      "label": "allo francoise jacky",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 47.5
+    },
+    {
       "label": "allo thentic",
       "clicks": 0,
       "impressions": 1,
@@ -6182,7 +6497,7 @@
     {
       "label": "almarea restaurant",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 33,
       "ctr": 0,
       "position": 10.4
     },
@@ -6238,9 +6553,9 @@
     {
       "label": "alter ego reze",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 53,
       "ctr": 0,
-      "position": 8.3
+      "position": 8.5
     },
     {
       "label": "alter egos",
@@ -6294,37 +6609,37 @@
     {
       "label": "alternative guestonline",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 27,
       "ctr": 0,
-      "position": 10
+      "position": 10.3
     },
     {
       "label": "alternative lafourchette",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 4.3
+      "position": 4.4
     },
     {
       "label": "alternative mozrest",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 21,
       "ctr": 0,
       "position": 6.8
     },
     {
       "label": "alternative the fork restaurateur",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 21,
       "ctr": 0,
-      "position": 9.7
+      "position": 10.0
     },
     {
       "label": "alternative thefork",
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 50,
       "ctr": 0,
-      "position": 16.5
+      "position": 15.9
     },
     {
       "label": "alternative thefork manager",
@@ -6383,46 +6698,39 @@
       "position": 1
     },
     {
-      "label": "amara anglet menu",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "label": "amara anglet restaurant",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
+      "position": 6.5
     },
     {
       "label": "amara avis",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 1
+      "position": 2.3
     },
     {
-      "label": "amara restaurant",
+      "label": "amara menu",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 6
     },
     {
-      "label": "amara restaurant anglet",
+      "label": "amara restaurant",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 5.1
+      "position": 5.2
     },
     {
-      "label": "amara restaurant de poisson 7 pl. des docteurs gentilhe, 64600 anglet",
+      "label": "amara restaurant anglet",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 10,
       "ctr": 0,
-      "position": 2.3
+      "position": 5.4
     },
     {
       "label": "amara restaurant menu",
@@ -6444,6 +6752,13 @@
       "impressions": 4,
       "ctr": 0,
       "position": 10.2
+    },
+    {
+      "label": "ambigu st vallier",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 52.5
     },
     {
       "label": "amone cordon bleu",
@@ -6469,7 +6784,7 @@
     {
       "label": "amone nantes",
       "clicks": 0,
-      "impressions": 181,
+      "impressions": 191,
       "ctr": 0,
       "position": 9.2
     },
@@ -6546,14 +6861,14 @@
     {
       "label": "amour de pomme de terre",
       "clicks": 0,
-      "impressions": 351,
+      "impressions": 374,
       "ctr": 0,
-      "position": 9.2
+      "position": 9.3
     },
     {
       "label": "amour de pomme de terre nantes",
       "clicks": 0,
-      "impressions": 169,
+      "impressions": 171,
       "ctr": 0,
       "position": 8.5
     },
@@ -6623,9 +6938,9 @@
     {
       "label": "amuse louche",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 30,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.3
     },
     {
       "label": "amuse louche douarnenez",
@@ -6651,7 +6966,7 @@
     {
       "label": "amusette cafe",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
       "position": 10
     },
@@ -6672,9 +6987,9 @@
     {
       "label": "ancestral angers",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9.1
+      "position": 9
     },
     {
       "label": "anemone cordon bleu",
@@ -6686,324 +7001,9 @@
     {
       "label": "anette la rochelle",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 22,
       "ctr": 0,
-      "position": 7.7
-    },
-    {
-      "label": "angers pizza",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 26
-    },
-    {
-      "label": "annette la rochelle",
-      "clicks": 0,
-      "impressions": 50,
-      "ctr": 0,
-      "position": 7.6
-    },
-    {
-      "label": "annette photos",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "label": "annette restaurant la rochelle",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 7.1
-    },
-    {
-      "label": "antoine et lulu",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 52.2
-    },
-    {
-      "label": "antonia le mans",
-      "clicks": 0,
-      "impressions": 43,
-      "ctr": 0,
-      "position": 8.5
-    },
-    {
-      "label": "antre nous pornic",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 10.2
-    },
-    {
-      "label": "apameia 99",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 27
-    },
-    {
-      "label": "aperta",
-      "clicks": 0,
-      "impressions": 36,
-      "ctr": 0,
-      "position": 8.1
-    },
-    {
-      "label": "aperta la rochelle",
-      "clicks": 0,
-      "impressions": 27,
-      "ctr": 0,
-      "position": 8.6
-    },
-    {
-      "label": "aponais",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "label": "app hotel restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "label": "app pide",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35
-    },
-    {
-      "label": "app restaurant best",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "label": "app'pide",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 36
-    },
-    {
-      "label": "appli reservation restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "label": "appli résa pas chère",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "label": "application caisse enregistreuse restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 94
-    },
-    {
-      "label": "application de gestion des réservations",
-      "clicks": 0,
-      "impressions": 47,
-      "ctr": 0,
-      "position": 33.7
-    },
-    {
-      "label": "application de reservation restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "label": "application de réservation",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 17
-    },
-    {
-      "label": "application de réservation restaurant",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 5.5
-    },
-    {
-      "label": "application gestion réservation restaurant",
-      "clicks": 0,
-      "impressions": 38,
-      "ctr": 0,
-      "position": 5.2
-    },
-    {
-      "label": "application pour réserver",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "label": "application reservation",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 15
-    },
-    {
-      "label": "application reservation restaurant",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 16.9
-    },
-    {
-      "label": "application restaurant entreprise",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19
-    },
-    {
-      "label": "application réservation restaurant",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 18.3
-    },
-    {
-      "label": "application réservation restaurant gratuit",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 22
-    },
-    {
-      "label": "apres demain",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 8.7
-    },
-    {
-      "label": "apres demain biarritz",
-      "clicks": 0,
-      "impressions": 98,
-      "ctr": 0,
-      "position": 7.5
-    },
-    {
-      "label": "apres demain restaurant biarritz",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "label": "après demain biarritz",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 6.6
-    },
-    {
-      "label": "après-demain biarritz",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.7
-    },
-    {
-      "label": "ar frogiz",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 41
-    },
-    {
-      "label": "archipel la chapelle sur erdre",
-      "clicks": 0,
-      "impressions": 66,
-      "ctr": 0,
-      "position": 7.8
-    },
-    {
-      "label": "archipel restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 27
-    },
-    {
-      "label": "archipel restaurant menu",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 37
-    },
-    {
-      "label": "ardent esvres",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "label": "ardent tours",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.3
-    },
-    {
-      "label": "argol restaurant",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "label": "ariana nantes",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.3
-    },
-    {
-      "label": "ariana restaurant",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 80
-    },
-    {
-      "label": "ariana restaurant nantes",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 12.5
-    },
-    {
-      "label": "ariana's",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 24
+      "position": 7.9
     }
   ]
 }
