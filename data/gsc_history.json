@@ -1153,5 +1153,12 @@
     "total_impressions": 588359,
     "pages_count": 1000,
     "queries_count": 1000
+  },
+  {
+    "date": "2026-12-16",
+    "total_clicks": 3432,
+    "total_impressions": 601847,
+    "pages_count": 1000,
+    "queries_count": 1000
   }
 ]
